@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:45:52.385Z",
+  "updatedAt": "2026-12-24T18:24:19.619Z",
   "snapshots": [
     {
       "date": "2026-03-24",
@@ -19667,6 +19667,95 @@
           "topPrizeAmount": 5000000,
           "topPrizesRemaining": 2,
           "topPrizeOddsOneIn": 1255587
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T18:24:19.619Z",
+      "csvAsOfDate": "2026-12-23",
+      "totalGames": 77,
+      "totalTopPrizesRemaining": 15728,
+      "bestOverall": {
+        "gameNumber": "2791",
+        "gameName": "$500 Payout",
+        "ticketPrice": 5,
+        "topPrizeAmount": 500,
+        "topPrizesRemaining": 4810,
+        "topPrizeOddsOneIn": 954.4162162162162
+      },
+      "bestByPrice": [
+        {
+          "ticketPrice": 1,
+          "gameNumber": "2779",
+          "gameName": "Gnome for the Holidays",
+          "topPrizeAmount": 500,
+          "topPrizesRemaining": 23,
+          "topPrizeOddsOneIn": 218606.78260869565
+        },
+        {
+          "ticketPrice": 2,
+          "gameNumber": "2715",
+          "gameName": "Find $200",
+          "topPrizeAmount": 200,
+          "topPrizesRemaining": 3185,
+          "topPrizeOddsOneIn": 1270.282574568289
+        },
+        {
+          "ticketPrice": 3,
+          "gameNumber": "2741",
+          "gameName": "Texas Loteria",
+          "topPrizeAmount": 50000,
+          "topPrizesRemaining": 13,
+          "topPrizeOddsOneIn": 2237370.3846153845
+        },
+        {
+          "ticketPrice": 5,
+          "gameNumber": "2791",
+          "gameName": "$500 Payout",
+          "topPrizeAmount": 500,
+          "topPrizesRemaining": 4810,
+          "topPrizeOddsOneIn": 954.4162162162162
+        },
+        {
+          "ticketPrice": 10,
+          "gameNumber": "2650",
+          "gameName": "$50, $100 OR $500!",
+          "topPrizeAmount": 500,
+          "topPrizesRemaining": 5687,
+          "topPrizeOddsOneIn": 1007.7928609108493
+        },
+        {
+          "ticketPrice": 20,
+          "gameNumber": "2678",
+          "gameName": "$100, $200, $500 OR $1,000!",
+          "topPrizeAmount": 1000,
+          "topPrizesRemaining": 1760,
+          "topPrizeOddsOneIn": 1616.3193181818183
+        },
+        {
+          "ticketPrice": 30,
+          "gameNumber": "2661",
+          "gameName": "Premier Play",
+          "topPrizeAmount": 1000000,
+          "topPrizesRemaining": 4,
+          "topPrizeOddsOneIn": 514348.75
+        },
+        {
+          "ticketPrice": 50,
+          "gameNumber": "2689",
+          "gameName": "Casino Millions",
+          "topPrizeAmount": 1000000,
+          "topPrizesRemaining": 6,
+          "topPrizeOddsOneIn": 332264.8333333333
+        },
+        {
+          "ticketPrice": 100,
+          "gameNumber": "2665",
+          "gameName": "$5,000,000 Fortune",
+          "topPrizeAmount": 5000000,
+          "topPrizesRemaining": 2,
+          "topPrizeOddsOneIn": 1254426
         }
       ]
     }
