@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T19:32:00.786Z",
+  "generatedAt": "2027-01-02T17:57:32.243Z",
   "source": {
     "scratchCsvUrl": "https://www.txbingo.org/export/sites/lottery/Games/Scratch_Offs/scratchoff.csv",
     "currentGamesUrl": "https://www.txbingo.org/export/sites/lottery/Games/Scratch_Offs/all.html",
-    "csvAsOfDate": "2026-12-31",
+    "csvAsOfDate": "2027-01-01",
     "detailPagesDiscovered": 78,
     "detailPagesWithFetchErrors": 0
   },
@@ -39,8 +39,8 @@
       "topPrizesRemaining": 3,
       "topPrizeOddsOneIn": null,
       "totalWinningTicketsPrinted": 240212,
-      "totalWinningTicketsClaimed": 199225,
-      "totalWinningTicketsRemaining": 40987,
+      "totalWinningTicketsClaimed": 199236,
+      "totalWinningTicketsRemaining": 40976,
       "anyPrizeOddsOneIn": null,
       "topPrizeMultiplier": 500,
       "prizeLevels": [
@@ -89,20 +89,20 @@
         {
           "amount": 3,
           "totalPrizes": 34188,
-          "claimedPrizes": 28716,
-          "remainingPrizes": 5472
+          "claimedPrizes": 28717,
+          "remainingPrizes": 5471
         },
         {
           "amount": 2,
           "totalPrizes": 36987,
-          "claimedPrizes": 30923,
-          "remainingPrizes": 6064
+          "claimedPrizes": 30925,
+          "remainingPrizes": 6062
         },
         {
           "amount": 1,
           "totalPrizes": 142200,
-          "claimedPrizes": 116819,
-          "remainingPrizes": 25381
+          "claimedPrizes": 116827,
+          "remainingPrizes": 25373
         }
       ]
     },
@@ -123,8 +123,8 @@
       "topPrizesRemaining": 2,
       "topPrizeOddsOneIn": null,
       "totalWinningTicketsPrinted": 214148,
-      "totalWinningTicketsClaimed": 156758,
-      "totalWinningTicketsRemaining": 57390,
+      "totalWinningTicketsClaimed": 156760,
+      "totalWinningTicketsRemaining": 57388,
       "anyPrizeOddsOneIn": null,
       "topPrizeMultiplier": 500,
       "prizeLevels": [
@@ -167,8 +167,8 @@
         {
           "amount": 3,
           "totalPrizes": 38449,
-          "claimedPrizes": 28476,
-          "remainingPrizes": 9973
+          "claimedPrizes": 28477,
+          "remainingPrizes": 9972
         },
         {
           "amount": 2,
@@ -179,8 +179,8 @@
         {
           "amount": 1,
           "totalPrizes": 109744,
-          "claimedPrizes": 79330,
-          "remainingPrizes": 30414
+          "claimedPrizes": 79331,
+          "remainingPrizes": 30413
         }
       ]
     },
@@ -193,17 +193,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 20201100,
       "overallOddsOneIn": 4.28,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 20181570,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 6,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 1709817.25,
+      "topPrizeOddsOneIn": 1707296.25,
       "totalWinningTicketsPrinted": 4715320,
-      "totalWinningTicketsClaimed": 3117360,
-      "totalWinningTicketsRemaining": 1597960,
-      "anyPrizeOddsOneIn": 4.280000125159578,
+      "totalWinningTicketsClaimed": 3119716,
+      "totalWinningTicketsRemaining": 1595604,
+      "anyPrizeOddsOneIn": 4.27999992479337,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -221,44 +221,44 @@
         {
           "amount": 500,
           "totalPrizes": 2537,
-          "claimedPrizes": 1713,
-          "remainingPrizes": 824
+          "claimedPrizes": 1715,
+          "remainingPrizes": 822
         },
         {
           "amount": 100,
           "totalPrizes": 66501,
-          "claimedPrizes": 44935,
-          "remainingPrizes": 21566
+          "claimedPrizes": 44980,
+          "remainingPrizes": 21521
         },
         {
           "amount": 50,
           "totalPrizes": 336757,
-          "claimedPrizes": 226687,
-          "remainingPrizes": 110070
+          "claimedPrizes": 226874,
+          "remainingPrizes": 109883
         },
         {
           "amount": 20,
           "totalPrizes": 403915,
-          "claimedPrizes": 271164,
-          "remainingPrizes": 132751
+          "claimedPrizes": 271366,
+          "remainingPrizes": 132549
         },
         {
           "amount": 15,
           "totalPrizes": 807963,
-          "claimedPrizes": 540763,
-          "remainingPrizes": 267200
+          "claimedPrizes": 541164,
+          "remainingPrizes": 266799
         },
         {
           "amount": 10,
           "totalPrizes": 1346695,
-          "claimedPrizes": 896449,
-          "remainingPrizes": 450246
+          "claimedPrizes": 897124,
+          "remainingPrizes": 449571
         },
         {
           "amount": 5,
           "totalPrizes": 1750840,
-          "claimedPrizes": 1135571,
-          "remainingPrizes": 615269
+          "claimedPrizes": 1136415,
+          "remainingPrizes": 614425
         }
       ]
     },
@@ -271,17 +271,17 @@
       "ticketPrice": 100,
       "approxTicketsInGame": 9179475,
       "overallOddsOneIn": 3.49,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 9166726,
       "topPrizeAmount": 10000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 0,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 2007056.25,
+      "topPrizeOddsOneIn": 2005549.5,
       "totalWinningTicketsPrinted": 2626569,
-      "totalWinningTicketsClaimed": 326218,
-      "totalWinningTicketsRemaining": 2300351,
-      "anyPrizeOddsOneIn": 3.490000004347163,
+      "totalWinningTicketsClaimed": 327945,
+      "totalWinningTicketsRemaining": 2298624,
+      "anyPrizeOddsOneIn": 3.490000104410291,
       "topPrizeMultiplier": 100000,
       "prizeLevels": [
         {
@@ -311,26 +311,26 @@
         {
           "amount": 500,
           "totalPrizes": 459042,
-          "claimedPrizes": 57862,
-          "remainingPrizes": 401180
+          "claimedPrizes": 58164,
+          "remainingPrizes": 400878
         },
         {
           "amount": 300,
           "totalPrizes": 458979,
-          "claimedPrizes": 57261,
-          "remainingPrizes": 401718
+          "claimedPrizes": 57569,
+          "remainingPrizes": 401410
         },
         {
           "amount": 200,
           "totalPrizes": 917874,
-          "claimedPrizes": 113790,
-          "remainingPrizes": 804084
+          "claimedPrizes": 114430,
+          "remainingPrizes": 803444
         },
         {
           "amount": 150,
           "totalPrizes": 764703,
-          "claimedPrizes": 94268,
-          "remainingPrizes": 670435
+          "claimedPrizes": 94745,
+          "remainingPrizes": 669958
         }
       ]
     },
@@ -343,17 +343,17 @@
       "ticketPrice": 100,
       "approxTicketsInGame": 6027705,
       "overallOddsOneIn": 3.23,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6023643,
       "topPrizeAmount": 7500000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1322161.5,
+      "topPrizeOddsOneIn": 1319694,
       "totalWinningTicketsPrinted": 1864905,
-      "totalWinningTicketsClaimed": 1046229,
-      "totalWinningTicketsRemaining": 818676,
-      "anyPrizeOddsOneIn": 3.229999413687466,
+      "totalWinningTicketsClaimed": 1047757,
+      "totalWinningTicketsRemaining": 817148,
+      "anyPrizeOddsOneIn": 3.229999951049259,
       "topPrizeMultiplier": 75000,
       "prizeLevels": [
         {
@@ -389,26 +389,26 @@
         {
           "amount": 500,
           "totalPrizes": 301489,
-          "claimedPrizes": 170420,
-          "remainingPrizes": 131069
+          "claimedPrizes": 170650,
+          "remainingPrizes": 130839
         },
         {
           "amount": 300,
           "totalPrizes": 100437,
-          "claimedPrizes": 56500,
-          "remainingPrizes": 43937
+          "claimedPrizes": 56583,
+          "remainingPrizes": 43854
         },
         {
           "amount": 200,
           "totalPrizes": 602484,
-          "claimedPrizes": 337869,
-          "remainingPrizes": 264615
+          "claimedPrizes": 338408,
+          "remainingPrizes": 264076
         },
         {
           "amount": 100,
           "totalPrizes": 803862,
-          "claimedPrizes": 450238,
-          "remainingPrizes": 353624
+          "claimedPrizes": 450914,
+          "remainingPrizes": 352948
         }
       ]
     },
@@ -421,17 +421,17 @@
       "ticketPrice": 50,
       "approxTicketsInGame": 4531160,
       "overallOddsOneIn": 3.59,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 4530648,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1042444.5,
+      "topPrizeOddsOneIn": 1039545.5,
       "totalWinningTicketsPrinted": 1262019,
-      "totalWinningTicketsClaimed": 681270,
-      "totalWinningTicketsRemaining": 580749,
-      "anyPrizeOddsOneIn": 3.590000154972286,
+      "totalWinningTicketsClaimed": 682885,
+      "totalWinningTicketsRemaining": 579134,
+      "anyPrizeOddsOneIn": 3.589999896397034,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -455,32 +455,32 @@
         {
           "amount": 500,
           "totalPrizes": 72448,
-          "claimedPrizes": 39258,
-          "remainingPrizes": 33190
+          "claimedPrizes": 39358,
+          "remainingPrizes": 33090
         },
         {
           "amount": 250,
           "totalPrizes": 113303,
-          "claimedPrizes": 61571,
-          "remainingPrizes": 51732
+          "claimedPrizes": 61725,
+          "remainingPrizes": 51578
         },
         {
           "amount": 150,
           "totalPrizes": 169941,
-          "claimedPrizes": 92161,
-          "remainingPrizes": 77780
+          "claimedPrizes": 92384,
+          "remainingPrizes": 77557
         },
         {
           "amount": 100,
           "totalPrizes": 566617,
-          "claimedPrizes": 305379,
-          "remainingPrizes": 261238
+          "claimedPrizes": 306097,
+          "remainingPrizes": 260520
         },
         {
           "amount": 75,
           "totalPrizes": 339468,
-          "claimedPrizes": 182767,
-          "remainingPrizes": 156701
+          "claimedPrizes": 183187,
+          "remainingPrizes": 156281
         }
       ]
     },
@@ -493,17 +493,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 8186150,
       "overallOddsOneIn": 3.41,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8195724,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 2308935,
+      "topPrizeOddsOneIn": 2303237,
       "totalWinningTicketsPrinted": 2403438,
-      "totalWinningTicketsClaimed": 1049224,
-      "totalWinningTicketsRemaining": 1354214,
-      "anyPrizeOddsOneIn": 3.410000191993289,
+      "totalWinningTicketsClaimed": 1052566,
+      "totalWinningTicketsRemaining": 1350872,
+      "anyPrizeOddsOneIn": 3.410000355326041,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -533,38 +533,38 @@
         {
           "amount": 500,
           "totalPrizes": 8256,
-          "claimedPrizes": 3611,
-          "remainingPrizes": 4645
+          "claimedPrizes": 3630,
+          "remainingPrizes": 4626
         },
         {
           "amount": 200,
           "totalPrizes": 102652,
-          "claimedPrizes": 45113,
-          "remainingPrizes": 57539
+          "claimedPrizes": 45275,
+          "remainingPrizes": 57377
         },
         {
           "amount": 100,
           "totalPrizes": 327446,
-          "claimedPrizes": 143891,
-          "remainingPrizes": 183555
+          "claimedPrizes": 144359,
+          "remainingPrizes": 183087
         },
         {
           "amount": 50,
           "totalPrizes": 523815,
-          "claimedPrizes": 230113,
-          "remainingPrizes": 293702
+          "claimedPrizes": 230832,
+          "remainingPrizes": 292983
         },
         {
           "amount": 30,
           "totalPrizes": 458485,
-          "claimedPrizes": 199792,
-          "remainingPrizes": 258693
+          "claimedPrizes": 200421,
+          "remainingPrizes": 258064
         },
         {
           "amount": 20,
           "totalPrizes": 982465,
-          "claimedPrizes": 426582,
-          "remainingPrizes": 555883
+          "claimedPrizes": 427927,
+          "remainingPrizes": 554538
         }
       ]
     },
@@ -577,17 +577,17 @@
       "ticketPrice": 50,
       "approxTicketsInGame": 6039620,
       "overallOddsOneIn": 3.66,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6035984,
       "topPrizeAmount": 5000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 1557890,
+      "topPrizeOddsOneIn": 1554567,
       "totalWinningTicketsPrinted": 1649176,
-      "totalWinningTicketsClaimed": 1223523,
-      "totalWinningTicketsRemaining": 425653,
-      "anyPrizeOddsOneIn": 3.66000004698663,
+      "totalWinningTicketsClaimed": 1224431,
+      "totalWinningTicketsRemaining": 424745,
+      "anyPrizeOddsOneIn": 3.660000706306137,
       "topPrizeMultiplier": 100000,
       "prizeLevels": [
         {
@@ -611,32 +611,32 @@
         {
           "amount": 500,
           "totalPrizes": 103290,
-          "claimedPrizes": 76867,
-          "remainingPrizes": 26423
+          "claimedPrizes": 76936,
+          "remainingPrizes": 26354
         },
         {
           "amount": 200,
           "totalPrizes": 181127,
-          "claimedPrizes": 134799,
-          "remainingPrizes": 46328
+          "claimedPrizes": 134889,
+          "remainingPrizes": 46238
         },
         {
           "amount": 150,
           "totalPrizes": 301981,
-          "claimedPrizes": 224097,
-          "remainingPrizes": 77884
+          "claimedPrizes": 224264,
+          "remainingPrizes": 77717
         },
         {
           "amount": 100,
           "totalPrizes": 453117,
-          "claimedPrizes": 336452,
-          "remainingPrizes": 116665
+          "claimedPrizes": 336681,
+          "remainingPrizes": 116436
         },
         {
           "amount": 50,
           "totalPrizes": 603854,
-          "claimedPrizes": 447066,
-          "remainingPrizes": 156788
+          "claimedPrizes": 447419,
+          "remainingPrizes": 156435
         }
       ]
     },
@@ -649,17 +649,17 @@
       "ticketPrice": 100,
       "approxTicketsInGame": 5610750,
       "overallOddsOneIn": 3.89,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5612095,
       "topPrizeAmount": 5000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1587678,
+      "topPrizeOddsOneIn": 1585556,
       "totalWinningTicketsPrinted": 1442698,
-      "totalWinningTicketsClaimed": 626411,
-      "totalWinningTicketsRemaining": 816287,
-      "anyPrizeOddsOneIn": 3.8899994732244907,
+      "totalWinningTicketsClaimed": 627502,
+      "totalWinningTicketsRemaining": 815196,
+      "anyPrizeOddsOneIn": 3.8899994602525036,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -689,26 +689,26 @@
         {
           "amount": 500,
           "totalPrizes": 374050,
-          "claimedPrizes": 163856,
-          "remainingPrizes": 210194
+          "claimedPrizes": 164132,
+          "remainingPrizes": 209918
         },
         {
           "amount": 300,
           "totalPrizes": 187035,
-          "claimedPrizes": 81755,
-          "remainingPrizes": 105280
+          "claimedPrizes": 81902,
+          "remainingPrizes": 105133
         },
         {
           "amount": 200,
           "totalPrizes": 280463,
-          "claimedPrizes": 121360,
-          "remainingPrizes": 159103
+          "claimedPrizes": 121568,
+          "remainingPrizes": 158895
         },
         {
           "amount": 150,
           "totalPrizes": 561184,
-          "claimedPrizes": 242489,
-          "remainingPrizes": 318695
+          "claimedPrizes": 242949,
+          "remainingPrizes": 318235
         }
       ]
     },
@@ -721,17 +721,17 @@
       "ticketPrice": 3,
       "approxTicketsInGame": 32682825,
       "overallOddsOneIn": 4.38,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 32660162,
       "topPrizeAmount": 50000,
       "topPrizesPrinted": 14,
       "topPrizesClaimed": 12,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 2398634.5,
+      "topPrizeOddsOneIn": 2389772,
       "totalWinningTicketsPrinted": 7456658,
-      "totalWinningTicketsClaimed": 6361391,
-      "totalWinningTicketsRemaining": 1095267,
-      "anyPrizeOddsOneIn": 4.379999580011084,
+      "totalWinningTicketsClaimed": 6365438,
+      "totalWinningTicketsRemaining": 1091220,
+      "anyPrizeOddsOneIn": 4.3800003665621965,
       "topPrizeMultiplier": 16666.7,
       "prizeLevels": [
         {
@@ -749,74 +749,74 @@
         {
           "amount": 250,
           "totalPrizes": 4891,
-          "claimedPrizes": 4080,
-          "remainingPrizes": 811
+          "claimedPrizes": 4082,
+          "remainingPrizes": 809
         },
         {
           "amount": 80,
           "totalPrizes": 15227,
-          "claimedPrizes": 13487,
-          "remainingPrizes": 1740
+          "claimedPrizes": 13501,
+          "remainingPrizes": 1726
         },
         {
           "amount": 50,
           "totalPrizes": 32723,
-          "claimedPrizes": 28358,
-          "remainingPrizes": 4365
+          "claimedPrizes": 28375,
+          "remainingPrizes": 4348
         },
         {
           "amount": 33,
           "totalPrizes": 104571,
-          "claimedPrizes": 92538,
-          "remainingPrizes": 12033
+          "claimedPrizes": 92591,
+          "remainingPrizes": 11980
         },
         {
           "amount": 30,
           "totalPrizes": 217898,
-          "claimedPrizes": 186927,
-          "remainingPrizes": 30971
+          "claimedPrizes": 187054,
+          "remainingPrizes": 30844
         },
         {
           "amount": 20,
           "totalPrizes": 217776,
-          "claimedPrizes": 189281,
-          "remainingPrizes": 28495
+          "claimedPrizes": 189407,
+          "remainingPrizes": 28369
         },
         {
           "amount": 18,
           "totalPrizes": 326855,
-          "claimedPrizes": 287696,
-          "remainingPrizes": 39159
+          "claimedPrizes": 287867,
+          "remainingPrizes": 38988
         },
         {
           "amount": 15,
           "totalPrizes": 653747,
-          "claimedPrizes": 573837,
-          "remainingPrizes": 79910
+          "claimedPrizes": 574194,
+          "remainingPrizes": 79553
         },
         {
           "amount": 10,
           "totalPrizes": 653697,
-          "claimedPrizes": 563838,
-          "remainingPrizes": 89859
+          "claimedPrizes": 564210,
+          "remainingPrizes": 89487
         },
         {
           "amount": 8,
           "totalPrizes": 871780,
-          "claimedPrizes": 757178,
-          "remainingPrizes": 114602
+          "claimedPrizes": 757655,
+          "remainingPrizes": 114125
         },
         {
           "amount": 5,
           "totalPrizes": 1307019,
-          "claimedPrizes": 1112137,
-          "remainingPrizes": 194882
+          "claimedPrizes": 1112868,
+          "remainingPrizes": 194151
         },
         {
           "amount": 3,
           "totalPrizes": 3050228,
-          "claimedPrizes": 2551827,
-          "remainingPrizes": 498401
+          "claimedPrizes": 2553427,
+          "remainingPrizes": 496801
         }
       ]
     },
@@ -829,17 +829,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 8199350,
       "overallOddsOneIn": 3.22,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8199128,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 8,
       "topPrizesClaimed": 7,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 418255,
+      "topPrizeOddsOneIn": 417396,
       "totalWinningTicketsPrinted": 2546313,
-      "totalWinningTicketsClaimed": 2416420,
-      "totalWinningTicketsRemaining": 129893,
-      "anyPrizeOddsOneIn": 3.2199964586236365,
+      "totalWinningTicketsClaimed": 2416687,
+      "totalWinningTicketsRemaining": 129626,
+      "anyPrizeOddsOneIn": 3.220002160060482,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -863,8 +863,8 @@
         {
           "amount": 500,
           "totalPrizes": 4528,
-          "claimedPrizes": 4369,
-          "remainingPrizes": 159
+          "claimedPrizes": 4370,
+          "remainingPrizes": 158
         },
         {
           "amount": 200,
@@ -875,38 +875,38 @@
         {
           "amount": 100,
           "totalPrizes": 54903,
-          "claimedPrizes": 52861,
-          "remainingPrizes": 2042
+          "claimedPrizes": 52868,
+          "remainingPrizes": 2035
         },
         {
           "amount": 50,
           "totalPrizes": 167391,
-          "claimedPrizes": 161339,
-          "remainingPrizes": 6052
+          "claimedPrizes": 161353,
+          "remainingPrizes": 6038
         },
         {
           "amount": 40,
           "totalPrizes": 95659,
-          "claimedPrizes": 91295,
-          "remainingPrizes": 4364
+          "claimedPrizes": 91305,
+          "remainingPrizes": 4354
         },
         {
           "amount": 30,
           "totalPrizes": 191325,
-          "claimedPrizes": 181123,
-          "remainingPrizes": 10202
+          "claimedPrizes": 181138,
+          "remainingPrizes": 10187
         },
         {
           "amount": 20,
           "totalPrizes": 628592,
-          "claimedPrizes": 597426,
-          "remainingPrizes": 31166
+          "claimedPrizes": 597499,
+          "remainingPrizes": 31093
         },
         {
           "amount": 10,
           "totalPrizes": 1393947,
-          "claimedPrizes": 1318410,
-          "remainingPrizes": 75537
+          "claimedPrizes": 1318557,
+          "remainingPrizes": 75390
         }
       ]
     },
@@ -919,17 +919,17 @@
       "ticketPrice": 2,
       "approxTicketsInGame": 18121000,
       "overallOddsOneIn": 4.09,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 18106655,
       "topPrizeAmount": 30000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 8,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 2757938,
+      "topPrizeOddsOneIn": 2747371.5,
       "totalWinningTicketsPrinted": 4427055,
-      "totalWinningTicketsClaimed": 3078430,
-      "totalWinningTicketsRemaining": 1348625,
-      "anyPrizeOddsOneIn": 4.089999814626008,
+      "totalWinningTicketsClaimed": 3083597,
+      "totalWinningTicketsRemaining": 1343458,
+      "anyPrizeOddsOneIn": 4.089999836243485,
       "topPrizeMultiplier": 15000,
       "prizeLevels": [
         {
@@ -947,68 +947,68 @@
         {
           "amount": 500,
           "totalPrizes": 913,
-          "claimedPrizes": 660,
-          "remainingPrizes": 253
+          "claimedPrizes": 662,
+          "remainingPrizes": 251
         },
         {
           "amount": 100,
           "totalPrizes": 3625,
-          "claimedPrizes": 2603,
-          "remainingPrizes": 1022
+          "claimedPrizes": 2606,
+          "remainingPrizes": 1019
         },
         {
           "amount": 50,
           "totalPrizes": 14326,
-          "claimedPrizes": 10132,
-          "remainingPrizes": 4194
+          "claimedPrizes": 10151,
+          "remainingPrizes": 4175
         },
         {
           "amount": 30,
           "totalPrizes": 22706,
-          "claimedPrizes": 16251,
-          "remainingPrizes": 6455
+          "claimedPrizes": 16283,
+          "remainingPrizes": 6423
         },
         {
           "amount": 20,
           "totalPrizes": 144968,
-          "claimedPrizes": 103355,
-          "remainingPrizes": 41613
+          "claimedPrizes": 103535,
+          "remainingPrizes": 41433
         },
         {
           "amount": 15,
           "totalPrizes": 181147,
-          "claimedPrizes": 131494,
-          "remainingPrizes": 49653
+          "claimedPrizes": 131709,
+          "remainingPrizes": 49438
         },
         {
           "amount": 10,
           "totalPrizes": 289962,
-          "claimedPrizes": 204531,
-          "remainingPrizes": 85431
+          "claimedPrizes": 204906,
+          "remainingPrizes": 85056
         },
         {
           "amount": 6,
           "totalPrizes": 434904,
-          "claimedPrizes": 304735,
-          "remainingPrizes": 130169
+          "claimedPrizes": 305249,
+          "remainingPrizes": 129655
         },
         {
           "amount": 5,
           "totalPrizes": 870000,
-          "claimedPrizes": 613927,
-          "remainingPrizes": 256073
+          "claimedPrizes": 614983,
+          "remainingPrizes": 255017
         },
         {
           "amount": 3,
           "totalPrizes": 652246,
-          "claimedPrizes": 446885,
-          "remainingPrizes": 205361
+          "claimedPrizes": 447624,
+          "remainingPrizes": 204622
         },
         {
           "amount": 2,
           "totalPrizes": 1812218,
-          "claimedPrizes": 1243826,
-          "remainingPrizes": 568392
+          "claimedPrizes": 1245858,
+          "remainingPrizes": 566360
         }
       ]
     },
@@ -1021,36 +1021,36 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 10202400,
       "overallOddsOneIn": 9.43,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 10198479,
       "topPrizeAmount": 500,
       "topPrizesPrinted": 10176,
-      "topPrizesClaimed": 4662,
-      "topPrizesRemaining": 5514,
-      "topPrizeOddsOneIn": 1008.4780558578165,
+      "topPrizesClaimed": 4669,
+      "topPrizesRemaining": 5507,
+      "topPrizeOddsOneIn": 1006.0646449972762,
       "totalWinningTicketsPrinted": 1081493,
-      "totalWinningTicketsClaimed": 491806,
-      "totalWinningTicketsRemaining": 589687,
-      "anyPrizeOddsOneIn": 9.429999304715892,
+      "totalWinningTicketsClaimed": 493964,
+      "totalWinningTicketsRemaining": 587529,
+      "anyPrizeOddsOneIn": 9.429999200039488,
       "topPrizeMultiplier": 50,
       "prizeLevels": [
         {
           "amount": 500,
           "totalPrizes": 10176,
-          "claimedPrizes": 4662,
-          "remainingPrizes": 5514
+          "claimedPrizes": 4669,
+          "remainingPrizes": 5507
         },
         {
           "amount": 100,
           "totalPrizes": 254956,
-          "claimedPrizes": 116531,
-          "remainingPrizes": 138425
+          "claimedPrizes": 117013,
+          "remainingPrizes": 137943
         },
         {
           "amount": 50,
           "totalPrizes": 816361,
-          "claimedPrizes": 370613,
-          "remainingPrizes": 445748
+          "claimedPrizes": 372282,
+          "remainingPrizes": 444079
         }
       ]
     },
@@ -1063,7 +1063,7 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 24210225,
       "overallOddsOneIn": 3.29,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 24226537,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 10,
@@ -1071,9 +1071,9 @@
       "topPrizesRemaining": 0,
       "topPrizeOddsOneIn": null,
       "totalWinningTicketsPrinted": 7363689,
-      "totalWinningTicketsClaimed": 7102376,
-      "totalWinningTicketsRemaining": 261313,
-      "anyPrizeOddsOneIn": 3.2900008801705236,
+      "totalWinningTicketsClaimed": 7102982,
+      "totalWinningTicketsRemaining": 260707,
+      "anyPrizeOddsOneIn": 3.289999884928291,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -1109,50 +1109,50 @@
         {
           "amount": 250,
           "totalPrizes": 63014,
-          "claimedPrizes": 60969,
-          "remainingPrizes": 2045
+          "claimedPrizes": 60971,
+          "remainingPrizes": 2043
         },
         {
           "amount": 200,
           "totalPrizes": 174386,
-          "claimedPrizes": 168100,
-          "remainingPrizes": 6286
+          "claimedPrizes": 168121,
+          "remainingPrizes": 6265
         },
         {
           "amount": 150,
           "totalPrizes": 193706,
-          "claimedPrizes": 187030,
-          "remainingPrizes": 6676
+          "claimedPrizes": 187039,
+          "remainingPrizes": 6667
         },
         {
           "amount": 100,
           "totalPrizes": 866645,
-          "claimedPrizes": 835412,
-          "remainingPrizes": 31233
+          "claimedPrizes": 835477,
+          "remainingPrizes": 31168
         },
         {
           "amount": 50,
           "totalPrizes": 968409,
-          "claimedPrizes": 936991,
-          "remainingPrizes": 31418
+          "claimedPrizes": 937083,
+          "remainingPrizes": 31326
         },
         {
           "amount": 40,
           "totalPrizes": 484034,
-          "claimedPrizes": 467920,
-          "remainingPrizes": 16114
+          "claimedPrizes": 467966,
+          "remainingPrizes": 16068
         },
         {
           "amount": 30,
           "totalPrizes": 1695038,
-          "claimedPrizes": 1635558,
-          "remainingPrizes": 59480
+          "claimedPrizes": 1635696,
+          "remainingPrizes": 59342
         },
         {
           "amount": 20,
           "totalPrizes": 2904374,
-          "claimedPrizes": 2796838,
-          "remainingPrizes": 107536
+          "claimedPrizes": 2797071,
+          "remainingPrizes": 107303
         }
       ]
     },
@@ -1165,7 +1165,7 @@
       "ticketPrice": 50,
       "approxTicketsInGame": 8031760,
       "overallOddsOneIn": 3.21,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8032213,
       "topPrizeAmount": 3000000,
       "topPrizesPrinted": 4,
@@ -1173,9 +1173,9 @@
       "topPrizesRemaining": 0,
       "topPrizeOddsOneIn": null,
       "totalWinningTicketsPrinted": 2502247,
-      "totalWinningTicketsClaimed": 2229939,
-      "totalWinningTicketsRemaining": 272308,
-      "anyPrizeOddsOneIn": 3.210001175139915,
+      "totalWinningTicketsClaimed": 2232372,
+      "totalWinningTicketsRemaining": 269875,
+      "anyPrizeOddsOneIn": 3.2100009263547937,
       "topPrizeMultiplier": 60000,
       "prizeLevels": [
         {
@@ -1211,50 +1211,50 @@
         {
           "amount": 500,
           "totalPrizes": 40169,
-          "claimedPrizes": 35852,
-          "remainingPrizes": 4317
+          "claimedPrizes": 35900,
+          "remainingPrizes": 4269
         },
         {
           "amount": 300,
           "totalPrizes": 50226,
-          "claimedPrizes": 44946,
-          "remainingPrizes": 5280
+          "claimedPrizes": 45002,
+          "remainingPrizes": 5224
         },
         {
           "amount": 250,
           "totalPrizes": 200822,
-          "claimedPrizes": 179181,
-          "remainingPrizes": 21641
+          "claimedPrizes": 179391,
+          "remainingPrizes": 21431
         },
         {
           "amount": 200,
           "totalPrizes": 200842,
-          "claimedPrizes": 179257,
-          "remainingPrizes": 21585
+          "claimedPrizes": 179462,
+          "remainingPrizes": 21380
         },
         {
           "amount": 150,
           "totalPrizes": 401588,
-          "claimedPrizes": 358060,
-          "remainingPrizes": 43528
+          "claimedPrizes": 358476,
+          "remainingPrizes": 43112
         },
         {
           "amount": 100,
           "totalPrizes": 401591,
-          "claimedPrizes": 358008,
-          "remainingPrizes": 43583
+          "claimedPrizes": 358377,
+          "remainingPrizes": 43214
         },
         {
           "amount": 75,
           "totalPrizes": 401585,
-          "claimedPrizes": 357632,
-          "remainingPrizes": 43953
+          "claimedPrizes": 358005,
+          "remainingPrizes": 43580
         },
         {
           "amount": 50,
           "totalPrizes": 803173,
-          "claimedPrizes": 715041,
-          "remainingPrizes": 88132
+          "claimedPrizes": 715797,
+          "remainingPrizes": 87376
         }
       ]
     },
@@ -1267,17 +1267,17 @@
       "ticketPrice": 30,
       "approxTicketsInGame": 6107225,
       "overallOddsOneIn": 3.55,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6110949,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 6,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 503793.75,
+      "topPrizeOddsOneIn": 502566.5,
       "totalWinningTicketsPrinted": 1721394,
-      "totalWinningTicketsClaimed": 1153739,
-      "totalWinningTicketsRemaining": 567655,
-      "anyPrizeOddsOneIn": 3.5499995595916536,
+      "totalWinningTicketsClaimed": 1155122,
+      "totalWinningTicketsRemaining": 566272,
+      "anyPrizeOddsOneIn": 3.550000706374322,
       "topPrizeMultiplier": 33333.3,
       "prizeLevels": [
         {
@@ -1307,38 +1307,38 @@
         {
           "amount": 500,
           "totalPrizes": 9890,
-          "claimedPrizes": 6535,
-          "remainingPrizes": 3355
+          "claimedPrizes": 6537,
+          "remainingPrizes": 3353
         },
         {
           "amount": 200,
           "totalPrizes": 122225,
-          "claimedPrizes": 82168,
-          "remainingPrizes": 40057
+          "claimedPrizes": 82265,
+          "remainingPrizes": 39960
         },
         {
           "amount": 100,
           "totalPrizes": 488578,
-          "claimedPrizes": 328524,
-          "remainingPrizes": 160054
+          "claimedPrizes": 328910,
+          "remainingPrizes": 159668
         },
         {
           "amount": 75,
           "totalPrizes": 183236,
-          "claimedPrizes": 123002,
-          "remainingPrizes": 60234
+          "claimedPrizes": 123169,
+          "remainingPrizes": 60067
         },
         {
           "amount": 50,
           "totalPrizes": 305285,
-          "claimedPrizes": 204369,
-          "remainingPrizes": 100916
+          "claimedPrizes": 204604,
+          "remainingPrizes": 100681
         },
         {
           "amount": 30,
           "totalPrizes": 610777,
-          "claimedPrizes": 408222,
-          "remainingPrizes": 202555
+          "claimedPrizes": 408718,
+          "remainingPrizes": 202059
         }
       ]
     },
@@ -1351,17 +1351,17 @@
       "ticketPrice": 3,
       "approxTicketsInGame": 24853750,
       "overallOddsOneIn": 4.07,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 24855486,
       "topPrizeAmount": 50000,
       "topPrizesPrinted": 13,
       "topPrizesClaimed": 8,
       "topPrizesRemaining": 5,
-      "topPrizeOddsOneIn": 2370167.8,
+      "topPrizeOddsOneIn": 2360276,
       "totalWinningTicketsPrinted": 6106999,
-      "totalWinningTicketsClaimed": 3195245,
-      "totalWinningTicketsRemaining": 2911754,
-      "anyPrizeOddsOneIn": 4.070000075555833,
+      "totalWinningTicketsClaimed": 3207397,
+      "totalWinningTicketsRemaining": 2899602,
+      "anyPrizeOddsOneIn": 4.069999951717511,
       "topPrizeMultiplier": 16666.7,
       "prizeLevels": [
         {
@@ -1379,50 +1379,50 @@
         {
           "amount": 500,
           "totalPrizes": 2110,
-          "claimedPrizes": 1168,
-          "remainingPrizes": 942
+          "claimedPrizes": 1174,
+          "remainingPrizes": 936
         },
         {
           "amount": 100,
           "totalPrizes": 40298,
-          "claimedPrizes": 22049,
-          "remainingPrizes": 18249
+          "claimedPrizes": 22136,
+          "remainingPrizes": 18162
         },
         {
           "amount": 50,
           "totalPrizes": 99461,
-          "claimedPrizes": 54393,
-          "remainingPrizes": 45068
+          "claimedPrizes": 54602,
+          "remainingPrizes": 44859
         },
         {
           "amount": 20,
           "totalPrizes": 298297,
-          "claimedPrizes": 162588,
-          "remainingPrizes": 135709
+          "claimedPrizes": 163269,
+          "remainingPrizes": 135028
         },
         {
           "amount": 15,
           "totalPrizes": 347883,
-          "claimedPrizes": 188900,
-          "remainingPrizes": 158983
+          "claimedPrizes": 189637,
+          "remainingPrizes": 158246
         },
         {
           "amount": 10,
           "totalPrizes": 1192980,
-          "claimedPrizes": 643481,
-          "remainingPrizes": 549499
+          "claimedPrizes": 645975,
+          "remainingPrizes": 547005
         },
         {
           "amount": 5,
           "totalPrizes": 1391852,
-          "claimedPrizes": 739318,
-          "remainingPrizes": 652534
+          "claimedPrizes": 742123,
+          "remainingPrizes": 649729
         },
         {
           "amount": 3,
           "totalPrizes": 2734034,
-          "claimedPrizes": 1383305,
-          "remainingPrizes": 1350729
+          "claimedPrizes": 1388438,
+          "remainingPrizes": 1345596
         }
       ]
     },
@@ -1435,17 +1435,17 @@
       "ticketPrice": 100,
       "approxTicketsInGame": 5645205,
       "overallOddsOneIn": 3.91,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5645528,
       "topPrizeAmount": 5000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1246500,
+      "topPrizeOddsOneIn": 1245816,
       "totalWinningTicketsPrinted": 1443869,
-      "totalWinningTicketsClaimed": 806273,
-      "totalWinningTicketsRemaining": 637596,
-      "anyPrizeOddsOneIn": 3.909999435379143,
+      "totalWinningTicketsClaimed": 806623,
+      "totalWinningTicketsRemaining": 637246,
+      "anyPrizeOddsOneIn": 3.9100002196953767,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -1475,26 +1475,26 @@
         {
           "amount": 500,
           "totalPrizes": 188129,
-          "claimedPrizes": 105363,
-          "remainingPrizes": 82766
+          "claimedPrizes": 105403,
+          "remainingPrizes": 82726
         },
         {
           "amount": 400,
           "totalPrizes": 187928,
-          "claimedPrizes": 105264,
-          "remainingPrizes": 82664
+          "claimedPrizes": 105309,
+          "remainingPrizes": 82619
         },
         {
           "amount": 250,
           "totalPrizes": 188129,
-          "claimedPrizes": 105000,
-          "remainingPrizes": 83129
+          "claimedPrizes": 105052,
+          "remainingPrizes": 83077
         },
         {
           "amount": 200,
           "totalPrizes": 847331,
-          "claimedPrizes": 472846,
-          "remainingPrizes": 374485
+          "claimedPrizes": 473059,
+          "remainingPrizes": 374272
         }
       ]
     },
@@ -1507,17 +1507,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 17339625,
       "overallOddsOneIn": 4.26,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 17324351,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 4,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 3906663,
+      "topPrizeOddsOneIn": 3879173,
       "totalWinningTicketsPrinted": 4066749,
-      "totalWinningTicketsClaimed": 3149692,
-      "totalWinningTicketsRemaining": 917057,
-      "anyPrizeOddsOneIn": 4.260000196280057,
+      "totalWinningTicketsClaimed": 3156145,
+      "totalWinningTicketsRemaining": 910604,
+      "anyPrizeOddsOneIn": 4.259999956073112,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -1535,74 +1535,74 @@
         {
           "amount": 500,
           "totalPrizes": 2036,
-          "claimedPrizes": 1618,
-          "remainingPrizes": 418
+          "claimedPrizes": 1621,
+          "remainingPrizes": 415
         },
         {
           "amount": 400,
           "totalPrizes": 1720,
-          "claimedPrizes": 1357,
-          "remainingPrizes": 363
+          "claimedPrizes": 1359,
+          "remainingPrizes": 361
         },
         {
           "amount": 300,
           "totalPrizes": 2034,
-          "claimedPrizes": 1593,
-          "remainingPrizes": 441
+          "claimedPrizes": 1596,
+          "remainingPrizes": 438
         },
         {
           "amount": 200,
           "totalPrizes": 3896,
-          "claimedPrizes": 3068,
-          "remainingPrizes": 828
+          "claimedPrizes": 3073,
+          "remainingPrizes": 823
         },
         {
           "amount": 100,
           "totalPrizes": 57728,
-          "claimedPrizes": 45746,
-          "remainingPrizes": 11982
+          "claimedPrizes": 45847,
+          "remainingPrizes": 11881
         },
         {
           "amount": 50,
           "totalPrizes": 184345,
-          "claimedPrizes": 146827,
-          "remainingPrizes": 37518
+          "claimedPrizes": 147136,
+          "remainingPrizes": 37209
         },
         {
           "amount": 30,
           "totalPrizes": 57767,
-          "claimedPrizes": 45943,
-          "remainingPrizes": 11824
+          "claimedPrizes": 46029,
+          "remainingPrizes": 11738
         },
         {
           "amount": 25,
           "totalPrizes": 346762,
-          "claimedPrizes": 273111,
-          "remainingPrizes": 73651
+          "claimedPrizes": 273685,
+          "remainingPrizes": 73077
         },
         {
           "amount": 20,
           "totalPrizes": 288930,
-          "claimedPrizes": 227185,
-          "remainingPrizes": 61745
+          "claimedPrizes": 227622,
+          "remainingPrizes": 61308
         },
         {
           "amount": 15,
           "totalPrizes": 404589,
-          "claimedPrizes": 316201,
-          "remainingPrizes": 88388
+          "claimedPrizes": 316900,
+          "remainingPrizes": 87689
         },
         {
           "amount": 10,
           "totalPrizes": 924841,
-          "claimedPrizes": 714138,
-          "remainingPrizes": 210703
+          "claimedPrizes": 715581,
+          "remainingPrizes": 209260
         },
         {
           "amount": 5,
           "totalPrizes": 1792084,
-          "claimedPrizes": 1372894,
-          "remainingPrizes": 419190
+          "claimedPrizes": 1375685,
+          "remainingPrizes": 416399
         }
       ]
     },
@@ -1615,17 +1615,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 22393250,
       "overallOddsOneIn": 3.56,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 22403909,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 8,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1715838,
+      "topPrizeOddsOneIn": 1696648,
       "totalWinningTicketsPrinted": 6293233,
-      "totalWinningTicketsClaimed": 5329279,
-      "totalWinningTicketsRemaining": 963954,
-      "anyPrizeOddsOneIn": 3.559999751025464,
+      "totalWinningTicketsClaimed": 5340060,
+      "totalWinningTicketsRemaining": 953173,
+      "anyPrizeOddsOneIn": 3.560000125895299,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -1649,50 +1649,50 @@
         {
           "amount": 500,
           "totalPrizes": 3719,
-          "claimedPrizes": 3183,
-          "remainingPrizes": 536
+          "claimedPrizes": 3185,
+          "remainingPrizes": 534
         },
         {
           "amount": 200,
           "totalPrizes": 22149,
-          "claimedPrizes": 19089,
-          "remainingPrizes": 3060
+          "claimedPrizes": 19125,
+          "remainingPrizes": 3024
         },
         {
           "amount": 100,
           "totalPrizes": 135237,
-          "claimedPrizes": 116152,
-          "remainingPrizes": 19085
+          "claimedPrizes": 116381,
+          "remainingPrizes": 18856
         },
         {
           "amount": 80,
           "totalPrizes": 83953,
-          "claimedPrizes": 72433,
-          "remainingPrizes": 11520
+          "claimedPrizes": 72565,
+          "remainingPrizes": 11388
         },
         {
           "amount": 50,
           "totalPrizes": 447865,
-          "claimedPrizes": 384612,
-          "remainingPrizes": 63253
+          "claimedPrizes": 385363,
+          "remainingPrizes": 62502
         },
         {
           "amount": 30,
           "totalPrizes": 1567555,
-          "claimedPrizes": 1343711,
-          "remainingPrizes": 223844
+          "claimedPrizes": 1346505,
+          "remainingPrizes": 221050
         },
         {
           "amount": 20,
           "totalPrizes": 1567547,
-          "claimedPrizes": 1338019,
-          "remainingPrizes": 229528
+          "claimedPrizes": 1340691,
+          "remainingPrizes": 226856
         },
         {
           "amount": 10,
           "totalPrizes": 2463136,
-          "claimedPrizes": 2050348,
-          "remainingPrizes": 412788
+          "claimedPrizes": 2054513,
+          "remainingPrizes": 408623
         }
       ]
     },
@@ -1705,17 +1705,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 34459550,
       "overallOddsOneIn": 3.54,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 34489749,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 9,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 4449876,
+      "topPrizeOddsOneIn": 4429014,
       "totalWinningTicketsPrinted": 9742867,
-      "totalWinningTicketsClaimed": 8485840,
-      "totalWinningTicketsRemaining": 1257027,
-      "anyPrizeOddsOneIn": 3.5400003341217015,
+      "totalWinningTicketsClaimed": 8491733,
+      "totalWinningTicketsRemaining": 1251134,
+      "anyPrizeOddsOneIn": 3.5399997122610367,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -1739,50 +1739,50 @@
         {
           "amount": 500,
           "totalPrizes": 6337,
-          "claimedPrizes": 5589,
-          "remainingPrizes": 748
+          "claimedPrizes": 5595,
+          "remainingPrizes": 742
         },
         {
           "amount": 200,
           "totalPrizes": 76080,
-          "claimedPrizes": 66962,
-          "remainingPrizes": 9118
+          "claimedPrizes": 67011,
+          "remainingPrizes": 9069
         },
         {
           "amount": 100,
           "totalPrizes": 354588,
-          "claimedPrizes": 312053,
-          "remainingPrizes": 42535
+          "claimedPrizes": 312267,
+          "remainingPrizes": 42321
         },
         {
           "amount": 50,
           "totalPrizes": 689191,
-          "claimedPrizes": 605646,
-          "remainingPrizes": 83545
+          "claimedPrizes": 606062,
+          "remainingPrizes": 83129
         },
         {
           "amount": 30,
           "totalPrizes": 2067573,
-          "claimedPrizes": 1820453,
-          "remainingPrizes": 247120
+          "claimedPrizes": 1821717,
+          "remainingPrizes": 245856
         },
         {
           "amount": 20,
           "totalPrizes": 1378382,
-          "claimedPrizes": 1208819,
-          "remainingPrizes": 169563
+          "claimedPrizes": 1209654,
+          "remainingPrizes": 168728
         },
         {
           "amount": 15,
           "totalPrizes": 1378579,
-          "claimedPrizes": 1193215,
-          "remainingPrizes": 185364
+          "claimedPrizes": 1194020,
+          "remainingPrizes": 184559
         },
         {
           "amount": 10,
           "totalPrizes": 3790255,
-          "claimedPrizes": 3271476,
-          "remainingPrizes": 518779
+          "claimedPrizes": 3273780,
+          "remainingPrizes": 516475
         }
       ]
     },
@@ -1803,8 +1803,8 @@
       "topPrizesRemaining": 1,
       "topPrizeOddsOneIn": null,
       "totalWinningTicketsPrinted": 221792,
-      "totalWinningTicketsClaimed": 203261,
-      "totalWinningTicketsRemaining": 18531,
+      "totalWinningTicketsClaimed": 203277,
+      "totalWinningTicketsRemaining": 18515,
       "anyPrizeOddsOneIn": null,
       "topPrizeMultiplier": 500,
       "prizeLevels": [
@@ -1841,8 +1841,8 @@
         {
           "amount": 20,
           "totalPrizes": 2284,
-          "claimedPrizes": 2190,
-          "remainingPrizes": 94
+          "claimedPrizes": 2191,
+          "remainingPrizes": 93
         },
         {
           "amount": 15,
@@ -1859,32 +1859,32 @@
         {
           "amount": 5,
           "totalPrizes": 7988,
-          "claimedPrizes": 7459,
-          "remainingPrizes": 529
+          "claimedPrizes": 7460,
+          "remainingPrizes": 528
         },
         {
           "amount": 4,
           "totalPrizes": 5712,
-          "claimedPrizes": 5283,
-          "remainingPrizes": 429
+          "claimedPrizes": 5285,
+          "remainingPrizes": 427
         },
         {
           "amount": 3,
           "totalPrizes": 12568,
-          "claimedPrizes": 11492,
-          "remainingPrizes": 1076
+          "claimedPrizes": 11493,
+          "remainingPrizes": 1075
         },
         {
           "amount": 2,
           "totalPrizes": 67427,
-          "claimedPrizes": 61997,
-          "remainingPrizes": 5430
+          "claimedPrizes": 62000,
+          "remainingPrizes": 5427
         },
         {
           "amount": 1,
           "totalPrizes": 116504,
-          "claimedPrizes": 106064,
-          "remainingPrizes": 10440
+          "claimedPrizes": 106072,
+          "remainingPrizes": 10432
         }
       ]
     },
@@ -1897,17 +1897,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 25087000,
       "overallOddsOneIn": 3.54,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 25085056,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 9,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 1983317,
+      "topPrizeOddsOneIn": 1974959,
       "totalWinningTicketsPrinted": 7086174,
-      "totalWinningTicketsClaimed": 6525915,
-      "totalWinningTicketsRemaining": 560259,
-      "anyPrizeOddsOneIn": 3.5400002498844283,
+      "totalWinningTicketsClaimed": 6528276,
+      "totalWinningTicketsRemaining": 557898,
+      "anyPrizeOddsOneIn": 3.5400001433953876,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -1931,50 +1931,50 @@
         {
           "amount": 500,
           "totalPrizes": 4186,
-          "claimedPrizes": 3908,
-          "remainingPrizes": 278
+          "claimedPrizes": 3909,
+          "remainingPrizes": 277
         },
         {
           "amount": 200,
           "totalPrizes": 54383,
-          "claimedPrizes": 50567,
-          "remainingPrizes": 3816
+          "claimedPrizes": 50582,
+          "remainingPrizes": 3801
         },
         {
           "amount": 100,
           "totalPrizes": 252885,
-          "claimedPrizes": 235276,
-          "remainingPrizes": 17609
+          "claimedPrizes": 235354,
+          "remainingPrizes": 17531
         },
         {
           "amount": 50,
           "totalPrizes": 501740,
-          "claimedPrizes": 465770,
-          "remainingPrizes": 35970
+          "claimedPrizes": 465928,
+          "remainingPrizes": 35812
         },
         {
           "amount": 30,
           "totalPrizes": 1505220,
-          "claimedPrizes": 1400551,
-          "remainingPrizes": 104669
+          "claimedPrizes": 1401071,
+          "remainingPrizes": 104149
         },
         {
           "amount": 20,
           "totalPrizes": 1003480,
-          "claimedPrizes": 930047,
-          "remainingPrizes": 73433
+          "claimedPrizes": 930405,
+          "remainingPrizes": 73075
         },
         {
           "amount": 15,
           "totalPrizes": 1003846,
-          "claimedPrizes": 919183,
-          "remainingPrizes": 84663
+          "claimedPrizes": 919515,
+          "remainingPrizes": 84331
         },
         {
           "amount": 10,
           "totalPrizes": 2759021,
-          "claimedPrizes": 2519335,
-          "remainingPrizes": 239686
+          "claimedPrizes": 2520234,
+          "remainingPrizes": 238787
         }
       ]
     },
@@ -1987,17 +1987,17 @@
       "ticketPrice": 50,
       "approxTicketsInGame": 4651020,
       "overallOddsOneIn": 3.76,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 4654026,
       "topPrizeAmount": 2000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 1479778,
+      "topPrizeOddsOneIn": 1476142,
       "totalWinningTicketsPrinted": 1237773,
-      "totalWinningTicketsClaimed": 844215,
-      "totalWinningTicketsRemaining": 393558,
-      "anyPrizeOddsOneIn": 3.7599997967262766,
+      "totalWinningTicketsClaimed": 845182,
+      "totalWinningTicketsRemaining": 392591,
+      "anyPrizeOddsOneIn": 3.759999592451177,
       "topPrizeMultiplier": 40000,
       "prizeLevels": [
         {
@@ -2021,38 +2021,38 @@
         {
           "amount": 500,
           "totalPrizes": 46836,
-          "claimedPrizes": 31971,
-          "remainingPrizes": 14865
+          "claimedPrizes": 32014,
+          "remainingPrizes": 14822
         },
         {
           "amount": 400,
           "totalPrizes": 65950,
-          "claimedPrizes": 45104,
-          "remainingPrizes": 20846
+          "claimedPrizes": 45159,
+          "remainingPrizes": 20791
         },
         {
           "amount": 250,
           "totalPrizes": 77490,
-          "claimedPrizes": 52982,
-          "remainingPrizes": 24508
+          "claimedPrizes": 53045,
+          "remainingPrizes": 24445
         },
         {
           "amount": 150,
           "totalPrizes": 290734,
-          "claimedPrizes": 198472,
-          "remainingPrizes": 92262
+          "claimedPrizes": 198673,
+          "remainingPrizes": 92061
         },
         {
           "amount": 100,
           "totalPrizes": 406919,
-          "claimedPrizes": 277521,
-          "remainingPrizes": 129398
+          "claimedPrizes": 277833,
+          "remainingPrizes": 129086
         },
         {
           "amount": 50,
           "totalPrizes": 348790,
-          "claimedPrizes": 237474,
-          "remainingPrizes": 111316
+          "claimedPrizes": 237767,
+          "remainingPrizes": 111023
         }
       ]
     },
@@ -2065,17 +2065,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 4965650,
       "overallOddsOneIn": 9.49,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 4967142,
       "topPrizeAmount": 1000,
       "topPrizesPrinted": 2974,
       "topPrizesClaimed": 1270,
       "topPrizesRemaining": 1704,
-      "topPrizeOddsOneIn": 1608.655516431925,
+      "topPrizeOddsOneIn": 1601.2705399061033,
       "totalWinningTicketsPrinted": 523408,
-      "totalWinningTicketsClaimed": 234562,
-      "totalWinningTicketsRemaining": 288846,
-      "anyPrizeOddsOneIn": 9.490001592544123,
+      "totalWinningTicketsClaimed": 235888,
+      "totalWinningTicketsRemaining": 287520,
+      "anyPrizeOddsOneIn": 9.490000695603785,
       "topPrizeMultiplier": 50,
       "prizeLevels": [
         {
@@ -2087,20 +2087,20 @@
         {
           "amount": 500,
           "totalPrizes": 23858,
-          "claimedPrizes": 10607,
-          "remainingPrizes": 13251
+          "claimedPrizes": 10679,
+          "remainingPrizes": 13179
         },
         {
           "amount": 200,
           "totalPrizes": 99302,
-          "claimedPrizes": 45171,
-          "remainingPrizes": 54131
+          "claimedPrizes": 45429,
+          "remainingPrizes": 53873
         },
         {
           "amount": 100,
           "totalPrizes": 397274,
-          "claimedPrizes": 177514,
-          "remainingPrizes": 219760
+          "claimedPrizes": 178510,
+          "remainingPrizes": 218764
         }
       ]
     },
@@ -2113,17 +2113,17 @@
       "ticketPrice": 50,
       "approxTicketsInGame": 5002420,
       "overallOddsOneIn": 3.45,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 4996770,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 4,
       "topPrizesRemaining": 6,
-      "topPrizeOddsOneIn": 324837.6666666667,
+      "topPrizeOddsOneIn": 324021.1666666667,
       "totalWinningTicketsPrinted": 1448339,
-      "totalWinningTicketsClaimed": 883404,
-      "totalWinningTicketsRemaining": 564935,
-      "anyPrizeOddsOneIn": 3.4500004425287867,
+      "totalWinningTicketsClaimed": 884824,
+      "totalWinningTicketsRemaining": 563515,
+      "anyPrizeOddsOneIn": 3.450000443643914,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -2147,32 +2147,32 @@
         {
           "amount": 500,
           "totalPrizes": 62975,
-          "claimedPrizes": 38344,
-          "remainingPrizes": 24631
+          "claimedPrizes": 38413,
+          "remainingPrizes": 24562
         },
         {
           "amount": 300,
           "totalPrizes": 71890,
-          "claimedPrizes": 43708,
-          "remainingPrizes": 28182
+          "claimedPrizes": 43769,
+          "remainingPrizes": 28121
         },
         {
           "amount": 200,
           "totalPrizes": 250121,
-          "claimedPrizes": 152957,
-          "remainingPrizes": 97164
+          "claimedPrizes": 153194,
+          "remainingPrizes": 96927
         },
         {
           "amount": 100,
           "totalPrizes": 562893,
-          "claimedPrizes": 343834,
-          "remainingPrizes": 219059
+          "claimedPrizes": 344375,
+          "remainingPrizes": 218518
         },
         {
           "amount": 50,
           "totalPrizes": 499843,
-          "claimedPrizes": 304210,
-          "remainingPrizes": 195633
+          "claimedPrizes": 304722,
+          "remainingPrizes": 195121
         }
       ]
     },
@@ -2185,17 +2185,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 6073475,
       "overallOddsOneIn": 3.82,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6074973,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 2113592.5,
+      "topPrizeOddsOneIn": 2106227.5,
       "totalWinningTicketsPrinted": 1590307,
-      "totalWinningTicketsClaimed": 483714,
-      "totalWinningTicketsRemaining": 1106593,
-      "anyPrizeOddsOneIn": 3.8199997650446007,
+      "totalWinningTicketsClaimed": 487570,
+      "totalWinningTicketsRemaining": 1102737,
+      "anyPrizeOddsOneIn": 3.8199996916762564,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -2219,38 +2219,38 @@
         {
           "amount": 500,
           "totalPrizes": 4061,
-          "claimedPrizes": 1244,
-          "remainingPrizes": 2817
+          "claimedPrizes": 1256,
+          "remainingPrizes": 2805
         },
         {
           "amount": 200,
           "totalPrizes": 67719,
-          "claimedPrizes": 20730,
-          "remainingPrizes": 46989
+          "claimedPrizes": 20902,
+          "remainingPrizes": 46817
         },
         {
           "amount": 100,
           "totalPrizes": 303611,
-          "claimedPrizes": 93219,
-          "remainingPrizes": 210392
+          "claimedPrizes": 93973,
+          "remainingPrizes": 209638
         },
         {
           "amount": 75,
           "totalPrizes": 121494,
-          "claimedPrizes": 37086,
-          "remainingPrizes": 84408
+          "claimedPrizes": 37395,
+          "remainingPrizes": 84099
         },
         {
           "amount": 40,
           "totalPrizes": 486024,
-          "claimedPrizes": 148599,
-          "remainingPrizes": 337425
+          "claimedPrizes": 149725,
+          "remainingPrizes": 336299
         },
         {
           "amount": 20,
           "totalPrizes": 607233,
-          "claimedPrizes": 182788,
-          "remainingPrizes": 424445
+          "claimedPrizes": 184271,
+          "remainingPrizes": 422962
         }
       ]
     },
@@ -2263,17 +2263,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 4998150,
       "overallOddsOneIn": 3.99,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5000164,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 3,
-      "topPrizeOddsOneIn": 1180017.3333333333,
+      "topPrizeOddsOneIn": 1166227.6666666667,
       "totalWinningTicketsPrinted": 1253174,
-      "totalWinningTicketsClaimed": 365943,
-      "totalWinningTicketsRemaining": 887231,
-      "anyPrizeOddsOneIn": 3.990000349401678,
+      "totalWinningTicketsClaimed": 376311,
+      "totalWinningTicketsRemaining": 876863,
+      "anyPrizeOddsOneIn": 3.9899995780412674,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -2291,44 +2291,44 @@
         {
           "amount": 500,
           "totalPrizes": 500,
-          "claimedPrizes": 146,
-          "remainingPrizes": 354
+          "claimedPrizes": 151,
+          "remainingPrizes": 349
         },
         {
           "amount": 100,
           "totalPrizes": 19717,
-          "claimedPrizes": 6234,
-          "remainingPrizes": 13483
+          "claimedPrizes": 6431,
+          "remainingPrizes": 13286
         },
         {
           "amount": 50,
           "totalPrizes": 66642,
-          "claimedPrizes": 20762,
-          "remainingPrizes": 45880
+          "claimedPrizes": 21374,
+          "remainingPrizes": 45268
         },
         {
           "amount": 20,
           "totalPrizes": 133284,
-          "claimedPrizes": 40460,
-          "remainingPrizes": 92824
+          "claimedPrizes": 41635,
+          "remainingPrizes": 91649
         },
         {
           "amount": 15,
           "totalPrizes": 133284,
-          "claimedPrizes": 39959,
-          "remainingPrizes": 93325
+          "claimedPrizes": 41091,
+          "remainingPrizes": 92193
         },
         {
           "amount": 10,
           "totalPrizes": 366515,
-          "claimedPrizes": 108091,
-          "remainingPrizes": 258424
+          "claimedPrizes": 111129,
+          "remainingPrizes": 255386
         },
         {
           "amount": 5,
           "totalPrizes": 533168,
-          "claimedPrizes": 150275,
-          "remainingPrizes": 382893
+          "claimedPrizes": 154484,
+          "remainingPrizes": 378684
         }
       ]
     },
@@ -2341,17 +2341,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 6114525,
       "overallOddsOneIn": 3.88,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6117278,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 2663876,
+      "topPrizeOddsOneIn": 2657125,
       "totalWinningTicketsPrinted": 1576618,
-      "totalWinningTicketsClaimed": 890052,
-      "totalWinningTicketsRemaining": 686566,
-      "anyPrizeOddsOneIn": 3.8799998834780633,
+      "totalWinningTicketsClaimed": 891792,
+      "totalWinningTicketsRemaining": 684826,
+      "anyPrizeOddsOneIn": 3.880000175226992,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -2375,38 +2375,38 @@
         {
           "amount": 500,
           "totalPrizes": 3897,
-          "claimedPrizes": 2219,
-          "remainingPrizes": 1678
+          "claimedPrizes": 2225,
+          "remainingPrizes": 1672
         },
         {
           "amount": 200,
           "totalPrizes": 55959,
-          "claimedPrizes": 31789,
-          "remainingPrizes": 24170
+          "claimedPrizes": 31851,
+          "remainingPrizes": 24108
         },
         {
           "amount": 100,
           "totalPrizes": 293490,
-          "claimedPrizes": 166707,
-          "remainingPrizes": 126783
+          "claimedPrizes": 167036,
+          "remainingPrizes": 126454
         },
         {
           "amount": 75,
           "totalPrizes": 97871,
-          "claimedPrizes": 55282,
-          "remainingPrizes": 42589
+          "claimedPrizes": 55396,
+          "remainingPrizes": 42475
         },
         {
           "amount": 50,
           "totalPrizes": 489077,
-          "claimedPrizes": 276686,
-          "remainingPrizes": 212391
+          "claimedPrizes": 277242,
+          "remainingPrizes": 211835
         },
         {
           "amount": 20,
           "totalPrizes": 636025,
-          "claimedPrizes": 357206,
-          "remainingPrizes": 278819
+          "claimedPrizes": 357879,
+          "remainingPrizes": 278146
         }
       ]
     },
@@ -2419,17 +2419,17 @@
       "ticketPrice": 2,
       "approxTicketsInGame": 9066375,
       "overallOddsOneIn": 3.97,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 9062001,
       "topPrizeAmount": 30000,
       "topPrizesPrinted": 6,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 2042319.75,
+      "topPrizeOddsOneIn": 2027548.5,
       "totalWinningTicketsPrinted": 2282620,
-      "totalWinningTicketsClaimed": 224867,
-      "totalWinningTicketsRemaining": 2057753,
-      "anyPrizeOddsOneIn": 3.9699998007535404,
+      "totalWinningTicketsClaimed": 239750,
+      "totalWinningTicketsRemaining": 2042870,
+      "anyPrizeOddsOneIn": 3.970000048950741,
       "topPrizeMultiplier": 15000,
       "prizeLevels": [
         {
@@ -2447,56 +2447,56 @@
         {
           "amount": 300,
           "totalPrizes": 2812,
-          "claimedPrizes": 337,
-          "remainingPrizes": 2475
+          "claimedPrizes": 364,
+          "remainingPrizes": 2448
         },
         {
           "amount": 100,
           "totalPrizes": 9629,
-          "claimedPrizes": 1158,
-          "remainingPrizes": 8471
+          "claimedPrizes": 1238,
+          "remainingPrizes": 8391
         },
         {
           "amount": 60,
           "totalPrizes": 7669,
-          "claimedPrizes": 929,
-          "remainingPrizes": 6740
+          "claimedPrizes": 978,
+          "remainingPrizes": 6691
         },
         {
           "amount": 40,
           "totalPrizes": 14564,
-          "claimedPrizes": 1790,
-          "remainingPrizes": 12774
+          "claimedPrizes": 1889,
+          "remainingPrizes": 12675
         },
         {
           "amount": 20,
           "totalPrizes": 60631,
-          "claimedPrizes": 6881,
-          "remainingPrizes": 53750
+          "claimedPrizes": 7334,
+          "remainingPrizes": 53297
         },
         {
           "amount": 10,
           "totalPrizes": 217475,
-          "claimedPrizes": 23707,
-          "remainingPrizes": 193768
+          "claimedPrizes": 25276,
+          "remainingPrizes": 192199
         },
         {
           "amount": 6,
           "totalPrizes": 205347,
-          "claimedPrizes": 21211,
-          "remainingPrizes": 184136
+          "claimedPrizes": 22612,
+          "remainingPrizes": 182735
         },
         {
           "amount": 3,
           "totalPrizes": 652288,
-          "claimedPrizes": 64052,
-          "remainingPrizes": 588236
+          "claimedPrizes": 68275,
+          "remainingPrizes": 584013
         },
         {
           "amount": 2,
           "totalPrizes": 1112159,
-          "claimedPrizes": 104794,
-          "remainingPrizes": 1007365
+          "claimedPrizes": 111776,
+          "remainingPrizes": 1000383
         }
       ]
     },
@@ -2509,17 +2509,17 @@
       "ticketPrice": 3,
       "approxTicketsInGame": 17205625,
       "overallOddsOneIn": 4.39,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 17208497,
       "topPrizeAmount": 60000,
       "topPrizesPrinted": 6,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 2511446.5,
+      "topPrizeOddsOneIn": 2509798,
       "totalWinningTicketsPrinted": 3919931,
-      "totalWinningTicketsClaimed": 1631597,
-      "totalWinningTicketsRemaining": 2288334,
-      "anyPrizeOddsOneIn": 4.389999886380222,
+      "totalWinningTicketsClaimed": 1633099,
+      "totalWinningTicketsRemaining": 2286832,
+      "anyPrizeOddsOneIn": 4.38999979010264,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -2549,50 +2549,50 @@
         {
           "amount": 90,
           "totalPrizes": 10772,
-          "claimedPrizes": 4598,
-          "remainingPrizes": 6174
+          "claimedPrizes": 4602,
+          "remainingPrizes": 6170
         },
         {
           "amount": 45,
           "totalPrizes": 17217,
-          "claimedPrizes": 7410,
-          "remainingPrizes": 9807
+          "claimedPrizes": 7418,
+          "remainingPrizes": 9799
         },
         {
           "amount": 30,
           "totalPrizes": 103266,
-          "claimedPrizes": 43796,
-          "remainingPrizes": 59470
+          "claimedPrizes": 43835,
+          "remainingPrizes": 59431
         },
         {
           "amount": 20,
           "totalPrizes": 240691,
-          "claimedPrizes": 102701,
-          "remainingPrizes": 137990
+          "claimedPrizes": 102802,
+          "remainingPrizes": 137889
         },
         {
           "amount": 15,
           "totalPrizes": 516273,
-          "claimedPrizes": 218473,
-          "remainingPrizes": 297800
+          "claimedPrizes": 218681,
+          "remainingPrizes": 297592
         },
         {
           "amount": 10,
           "totalPrizes": 619463,
-          "claimedPrizes": 261713,
-          "remainingPrizes": 357750
+          "claimedPrizes": 261936,
+          "remainingPrizes": 357527
         },
         {
           "amount": 5,
           "totalPrizes": 688271,
-          "claimedPrizes": 285229,
-          "remainingPrizes": 403042
+          "claimedPrizes": 285511,
+          "remainingPrizes": 402760
         },
         {
           "amount": 3,
           "totalPrizes": 1720521,
-          "claimedPrizes": 706216,
-          "remainingPrizes": 1014305
+          "claimedPrizes": 706853,
+          "remainingPrizes": 1013668
         }
       ]
     },
@@ -2605,17 +2605,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 11808600,
       "overallOddsOneIn": 3.98,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 11806837,
       "topPrizeAmount": 500000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1951334.5,
+      "topPrizeOddsOneIn": 1949255,
       "totalWinningTicketsPrinted": 2966542,
-      "totalWinningTicketsClaimed": 1985972,
-      "totalWinningTicketsRemaining": 980570,
-      "anyPrizeOddsOneIn": 3.9800004079260023,
+      "totalWinningTicketsClaimed": 1987017,
+      "totalWinningTicketsRemaining": 979525,
+      "anyPrizeOddsOneIn": 3.9800005104514944,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -2639,44 +2639,44 @@
         {
           "amount": 500,
           "totalPrizes": 881,
-          "claimedPrizes": 593,
-          "remainingPrizes": 288
+          "claimedPrizes": 594,
+          "remainingPrizes": 287
         },
         {
           "amount": 200,
           "totalPrizes": 15015,
-          "claimedPrizes": 10154,
-          "remainingPrizes": 4861
+          "claimedPrizes": 10156,
+          "remainingPrizes": 4859
         },
         {
           "amount": 100,
           "totalPrizes": 116898,
-          "claimedPrizes": 79081,
-          "remainingPrizes": 37817
+          "claimedPrizes": 79125,
+          "remainingPrizes": 37773
         },
         {
           "amount": 50,
           "totalPrizes": 472544,
-          "claimedPrizes": 319018,
-          "remainingPrizes": 153526
+          "claimedPrizes": 319195,
+          "remainingPrizes": 153349
         },
         {
           "amount": 30,
           "totalPrizes": 354144,
-          "claimedPrizes": 238530,
-          "remainingPrizes": 115614
+          "claimedPrizes": 238627,
+          "remainingPrizes": 115517
         },
         {
           "amount": 20,
           "totalPrizes": 826316,
-          "claimedPrizes": 554897,
-          "remainingPrizes": 271419
+          "claimedPrizes": 555195,
+          "remainingPrizes": 271121
         },
         {
           "amount": 10,
           "totalPrizes": 1180617,
-          "claimedPrizes": 783625,
-          "remainingPrizes": 396992
+          "claimedPrizes": 784051,
+          "remainingPrizes": 396566
         }
       ]
     },
@@ -2689,17 +2689,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 7131450,
       "overallOddsOneIn": 3.88,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 7125504,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1246970,
+      "topPrizeOddsOneIn": 1245837,
       "totalWinningTicketsPrinted": 1836470,
-      "totalWinningTicketsClaimed": 1193702,
-      "totalWinningTicketsRemaining": 642768,
-      "anyPrizeOddsOneIn": 3.8800002489234062,
+      "totalWinningTicketsClaimed": 1194286,
+      "totalWinningTicketsRemaining": 642184,
+      "anyPrizeOddsOneIn": 3.880000124574888,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -2723,38 +2723,38 @@
         {
           "amount": 500,
           "totalPrizes": 6537,
-          "claimedPrizes": 4267,
-          "remainingPrizes": 2270
+          "claimedPrizes": 4271,
+          "remainingPrizes": 2266
         },
         {
           "amount": 200,
           "totalPrizes": 46728,
-          "claimedPrizes": 30471,
-          "remainingPrizes": 16257
+          "claimedPrizes": 30482,
+          "remainingPrizes": 16246
         },
         {
           "amount": 100,
           "totalPrizes": 427807,
-          "claimedPrizes": 279208,
-          "remainingPrizes": 148599
+          "claimedPrizes": 279337,
+          "remainingPrizes": 148470
         },
         {
           "amount": 50,
           "totalPrizes": 285297,
-          "claimedPrizes": 185762,
-          "remainingPrizes": 99535
+          "claimedPrizes": 185848,
+          "remainingPrizes": 99449
         },
         {
           "amount": 40,
           "totalPrizes": 356634,
-          "claimedPrizes": 232383,
-          "remainingPrizes": 124251
+          "claimedPrizes": 232492,
+          "remainingPrizes": 124142
         },
         {
           "amount": 20,
           "totalPrizes": 713264,
-          "claimedPrizes": 461484,
-          "remainingPrizes": 251780
+          "claimedPrizes": 461729,
+          "remainingPrizes": 251535
         }
       ]
     },
@@ -2767,54 +2767,54 @@
       "ticketPrice": 2,
       "approxTicketsInGame": 9173750,
       "overallOddsOneIn": 4.82,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 9167799,
       "topPrizeAmount": 200,
       "topPrizesPrinted": 7609,
-      "topPrizesClaimed": 4465,
-      "topPrizesRemaining": 3144,
-      "topPrizeOddsOneIn": 1272.5842875318067,
+      "topPrizesClaimed": 4468,
+      "topPrizesRemaining": 3141,
+      "topPrizeOddsOneIn": 1272.331104743712,
       "totalWinningTicketsPrinted": 1902033,
-      "totalWinningTicketsClaimed": 1071949,
-      "totalWinningTicketsRemaining": 830084,
-      "anyPrizeOddsOneIn": 4.820000144563683,
+      "totalWinningTicketsClaimed": 1072906,
+      "totalWinningTicketsRemaining": 829127,
+      "anyPrizeOddsOneIn": 4.819999831147701,
       "topPrizeMultiplier": 100,
       "prizeLevels": [
         {
           "amount": 200,
           "totalPrizes": 7609,
-          "claimedPrizes": 4465,
-          "remainingPrizes": 3144
+          "claimedPrizes": 4468,
+          "remainingPrizes": 3141
         },
         {
           "amount": 50,
           "totalPrizes": 22971,
-          "claimedPrizes": 13412,
-          "remainingPrizes": 9559
+          "claimedPrizes": 13426,
+          "remainingPrizes": 9545
         },
         {
           "amount": 20,
           "totalPrizes": 110077,
-          "claimedPrizes": 64312,
-          "remainingPrizes": 45765
+          "claimedPrizes": 64355,
+          "remainingPrizes": 45722
         },
         {
           "amount": 10,
           "totalPrizes": 220188,
-          "claimedPrizes": 127132,
-          "remainingPrizes": 93056
+          "claimedPrizes": 127263,
+          "remainingPrizes": 92925
         },
         {
           "amount": 5,
           "totalPrizes": 587116,
-          "claimedPrizes": 333928,
-          "remainingPrizes": 253188
+          "claimedPrizes": 334199,
+          "remainingPrizes": 252917
         },
         {
           "amount": 2,
           "totalPrizes": 954072,
-          "claimedPrizes": 528700,
-          "remainingPrizes": 425372
+          "claimedPrizes": 529195,
+          "remainingPrizes": 424877
         }
       ]
     },
@@ -2827,17 +2827,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 5138550,
       "overallOddsOneIn": 4.27,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5134385,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 917926,
+      "topPrizeOddsOneIn": 905423.5,
       "totalWinningTicketsPrinted": 1202432,
-      "totalWinningTicketsClaimed": 772490,
-      "totalWinningTicketsRemaining": 429942,
-      "anyPrizeOddsOneIn": 4.269999209195659,
+      "totalWinningTicketsClaimed": 778346,
+      "totalWinningTicketsRemaining": 424086,
+      "anyPrizeOddsOneIn": 4.269999481237297,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -2855,44 +2855,44 @@
         {
           "amount": 500,
           "totalPrizes": 538,
-          "claimedPrizes": 363,
-          "remainingPrizes": 175
+          "claimedPrizes": 366,
+          "remainingPrizes": 172
         },
         {
           "amount": 250,
           "totalPrizes": 2172,
-          "claimedPrizes": 1465,
-          "remainingPrizes": 707
+          "claimedPrizes": 1472,
+          "remainingPrizes": 700
         },
         {
           "amount": 100,
           "totalPrizes": 12164,
-          "claimedPrizes": 8026,
-          "remainingPrizes": 4138
+          "claimedPrizes": 8086,
+          "remainingPrizes": 4078
         },
         {
           "amount": 50,
           "totalPrizes": 34220,
-          "claimedPrizes": 22680,
-          "remainingPrizes": 11540
+          "claimedPrizes": 22867,
+          "remainingPrizes": 11353
         },
         {
           "amount": 25,
           "totalPrizes": 91490,
-          "claimedPrizes": 60180,
-          "remainingPrizes": 31310
+          "claimedPrizes": 60635,
+          "remainingPrizes": 30855
         },
         {
           "amount": 15,
           "totalPrizes": 559437,
-          "claimedPrizes": 364096,
-          "remainingPrizes": 195341
+          "claimedPrizes": 366867,
+          "remainingPrizes": 192570
         },
         {
           "amount": 5,
           "totalPrizes": 502356,
-          "claimedPrizes": 315640,
-          "remainingPrizes": 186716
+          "claimedPrizes": 318013,
+          "remainingPrizes": 184343
         }
       ]
     },
@@ -2905,17 +2905,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 8161700,
       "overallOddsOneIn": 3.8,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8156358,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 0,
       "topPrizesRemaining": 5,
-      "topPrizeOddsOneIn": 1428124.4,
+      "topPrizeOddsOneIn": 1417318,
       "totalWinningTicketsPrinted": 2146410,
-      "totalWinningTicketsClaimed": 267299,
-      "totalWinningTicketsRemaining": 1879111,
-      "anyPrizeOddsOneIn": 3.800000106433308,
+      "totalWinningTicketsClaimed": 281518,
+      "totalWinningTicketsRemaining": 1864892,
+      "anyPrizeOddsOneIn": 3.8000002144896325,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -2939,44 +2939,44 @@
         {
           "amount": 500,
           "totalPrizes": 901,
-          "claimedPrizes": 111,
-          "remainingPrizes": 790
+          "claimedPrizes": 120,
+          "remainingPrizes": 781
         },
         {
           "amount": 300,
           "totalPrizes": 971,
-          "claimedPrizes": 127,
-          "remainingPrizes": 844
+          "claimedPrizes": 130,
+          "remainingPrizes": 841
         },
         {
           "amount": 100,
           "totalPrizes": 22526,
-          "claimedPrizes": 2854,
-          "remainingPrizes": 19672
+          "claimedPrizes": 2992,
+          "remainingPrizes": 19534
         },
         {
           "amount": 50,
           "totalPrizes": 489777,
-          "claimedPrizes": 62705,
-          "remainingPrizes": 427072
+          "claimedPrizes": 65976,
+          "remainingPrizes": 423801
         },
         {
           "amount": 30,
           "totalPrizes": 326467,
-          "claimedPrizes": 41238,
-          "remainingPrizes": 285229
+          "claimedPrizes": 43423,
+          "remainingPrizes": 283044
         },
         {
           "amount": 20,
           "totalPrizes": 543855,
-          "claimedPrizes": 67849,
-          "remainingPrizes": 476006
+          "claimedPrizes": 71441,
+          "remainingPrizes": 472414
         },
         {
           "amount": 10,
           "totalPrizes": 761826,
-          "claimedPrizes": 92408,
-          "remainingPrizes": 669418
+          "claimedPrizes": 97429,
+          "remainingPrizes": 664397
         }
       ]
     },
@@ -2989,17 +2989,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 30139300,
       "overallOddsOneIn": 3.54,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 30121120,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 14,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 13,
-      "topPrizeOddsOneIn": 1909383.1538461538,
+      "topPrizeOddsOneIn": 1905891.3076923077,
       "totalWinningTicketsPrinted": 8508791,
-      "totalWinningTicketsClaimed": 1496932,
-      "totalWinningTicketsRemaining": 7011859,
-      "anyPrizeOddsOneIn": 3.5400000199661745,
+      "totalWinningTicketsClaimed": 1509755,
+      "totalWinningTicketsRemaining": 6999036,
+      "anyPrizeOddsOneIn": 3.5399999371341995,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -3023,50 +3023,50 @@
         {
           "amount": 500,
           "totalPrizes": 5023,
-          "claimedPrizes": 904,
-          "remainingPrizes": 4119
+          "claimedPrizes": 908,
+          "remainingPrizes": 4115
         },
         {
           "amount": 200,
           "totalPrizes": 65261,
-          "claimedPrizes": 11597,
-          "remainingPrizes": 53664
+          "claimedPrizes": 11689,
+          "remainingPrizes": 53572
         },
         {
           "amount": 100,
           "totalPrizes": 298968,
-          "claimedPrizes": 53448,
-          "remainingPrizes": 245520
+          "claimedPrizes": 53919,
+          "remainingPrizes": 245049
         },
         {
           "amount": 50,
           "totalPrizes": 602786,
-          "claimedPrizes": 107481,
-          "remainingPrizes": 495305
+          "claimedPrizes": 108397,
+          "remainingPrizes": 494389
         },
         {
           "amount": 30,
           "totalPrizes": 1808358,
-          "claimedPrizes": 322307,
-          "remainingPrizes": 1486051
+          "claimedPrizes": 325015,
+          "remainingPrizes": 1483343
         },
         {
           "amount": 20,
           "totalPrizes": 1205572,
-          "claimedPrizes": 213540,
-          "remainingPrizes": 992032
+          "claimedPrizes": 215355,
+          "remainingPrizes": 990217
         },
         {
           "amount": 15,
           "totalPrizes": 1205176,
-          "claimedPrizes": 210817,
-          "remainingPrizes": 994359
+          "claimedPrizes": 212601,
+          "remainingPrizes": 992575
         },
         {
           "amount": 10,
           "totalPrizes": 3315917,
-          "claimedPrizes": 576556,
-          "remainingPrizes": 2739361
+          "claimedPrizes": 581589,
+          "remainingPrizes": 2734328
         }
       ]
     },
@@ -3079,17 +3079,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 6064025,
       "overallOddsOneIn": 3.84,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6060741,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1049203,
+      "topPrizeOddsOneIn": 1046934,
       "totalWinningTicketsPrinted": 1578318,
-      "totalWinningTicketsClaimed": 1031858,
-      "totalWinningTicketsRemaining": 546460,
-      "anyPrizeOddsOneIn": 3.839999268015957,
+      "totalWinningTicketsClaimed": 1033040,
+      "totalWinningTicketsRemaining": 545278,
+      "anyPrizeOddsOneIn": 3.840000880284919,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -3113,32 +3113,32 @@
         {
           "amount": 500,
           "totalPrizes": 3084,
-          "claimedPrizes": 1988,
-          "remainingPrizes": 1096
+          "claimedPrizes": 1993,
+          "remainingPrizes": 1091
         },
         {
           "amount": 200,
           "totalPrizes": 71653,
-          "claimedPrizes": 46720,
-          "remainingPrizes": 24933
+          "claimedPrizes": 46776,
+          "remainingPrizes": 24877
         },
         {
           "amount": 100,
           "totalPrizes": 291191,
-          "claimedPrizes": 191660,
-          "remainingPrizes": 99531
+          "claimedPrizes": 191885,
+          "remainingPrizes": 99306
         },
         {
           "amount": 50,
           "totalPrizes": 582417,
-          "claimedPrizes": 381301,
-          "remainingPrizes": 201116
+          "claimedPrizes": 381754,
+          "remainingPrizes": 200663
         },
         {
           "amount": 20,
           "totalPrizes": 629764,
-          "claimedPrizes": 410054,
-          "remainingPrizes": 219710
+          "claimedPrizes": 410497,
+          "remainingPrizes": 219267
         }
       ]
     },
@@ -3151,17 +3151,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 7911300,
       "overallOddsOneIn": 3.82,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 7910899,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 6,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 801500,
+      "topPrizeOddsOneIn": 800600.5,
       "totalWinningTicketsPrinted": 2070916,
-      "totalWinningTicketsClaimed": 1231649,
-      "totalWinningTicketsRemaining": 839267,
-      "anyPrizeOddsOneIn": 3.8200000714909557,
+      "totalWinningTicketsClaimed": 1232591,
+      "totalWinningTicketsRemaining": 838325,
+      "anyPrizeOddsOneIn": 3.8200005964273998,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -3191,44 +3191,44 @@
         {
           "amount": 500,
           "totalPrizes": 2646,
-          "claimedPrizes": 1584,
-          "remainingPrizes": 1062
+          "claimedPrizes": 1590,
+          "remainingPrizes": 1056
         },
         {
           "amount": 200,
           "totalPrizes": 17458,
-          "claimedPrizes": 10464,
-          "remainingPrizes": 6994
+          "claimedPrizes": 10470,
+          "remainingPrizes": 6988
         },
         {
           "amount": 100,
           "totalPrizes": 72523,
-          "claimedPrizes": 43533,
-          "remainingPrizes": 28990
+          "claimedPrizes": 43572,
+          "remainingPrizes": 28951
         },
         {
           "amount": 50,
           "totalPrizes": 276930,
-          "claimedPrizes": 166306,
-          "remainingPrizes": 110624
+          "claimedPrizes": 166432,
+          "remainingPrizes": 110498
         },
         {
           "amount": 30,
           "totalPrizes": 276843,
-          "claimedPrizes": 165804,
-          "remainingPrizes": 111039
+          "claimedPrizes": 165925,
+          "remainingPrizes": 110918
         },
         {
           "amount": 20,
           "totalPrizes": 474627,
-          "claimedPrizes": 281488,
-          "remainingPrizes": 193139
+          "claimedPrizes": 281715,
+          "remainingPrizes": 192912
         },
         {
           "amount": 10,
           "totalPrizes": 949443,
-          "claimedPrizes": 562214,
-          "remainingPrizes": 387229
+          "claimedPrizes": 562631,
+          "remainingPrizes": 386812
         }
       ]
     },
@@ -3241,17 +3241,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 6119075,
       "overallOddsOneIn": 3.61,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6117177,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1537748,
+      "topPrizeOddsOneIn": 1536089.5,
       "totalWinningTicketsPrinted": 1694509,
-      "totalWinningTicketsClaimed": 842571,
-      "totalWinningTicketsRemaining": 851938,
-      "anyPrizeOddsOneIn": 3.6099997887170194,
+      "totalWinningTicketsClaimed": 843490,
+      "totalWinningTicketsRemaining": 851019,
+      "anyPrizeOddsOneIn": 3.6100004817753777,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -3275,38 +3275,38 @@
         {
           "amount": 500,
           "totalPrizes": 9163,
-          "claimedPrizes": 4585,
-          "remainingPrizes": 4578
+          "claimedPrizes": 4591,
+          "remainingPrizes": 4572
         },
         {
           "amount": 200,
           "totalPrizes": 84141,
-          "claimedPrizes": 42002,
-          "remainingPrizes": 42139
+          "claimedPrizes": 42050,
+          "remainingPrizes": 42091
         },
         {
           "amount": 100,
           "totalPrizes": 193821,
-          "claimedPrizes": 96699,
-          "remainingPrizes": 97122
+          "claimedPrizes": 96800,
+          "remainingPrizes": 97021
         },
         {
           "amount": 50,
           "totalPrizes": 489737,
-          "claimedPrizes": 244330,
-          "remainingPrizes": 245407
+          "claimedPrizes": 244583,
+          "remainingPrizes": 245154
         },
         {
           "amount": 40,
           "totalPrizes": 183489,
-          "claimedPrizes": 91445,
-          "remainingPrizes": 92044
+          "claimedPrizes": 91540,
+          "remainingPrizes": 91949
         },
         {
           "amount": 20,
           "totalPrizes": 733928,
-          "claimedPrizes": 363399,
-          "remainingPrizes": 370529
+          "claimedPrizes": 363815,
+          "remainingPrizes": 370113
         }
       ]
     },
@@ -3319,17 +3319,17 @@
       "ticketPrice": 30,
       "approxTicketsInGame": 8197000,
       "overallOddsOneIn": 3.54,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8196495,
       "topPrizeAmount": 2000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 2236133,
+      "topPrizeOddsOneIn": 2230533,
       "totalWinningTicketsPrinted": 2315394,
-      "totalWinningTicketsClaimed": 1052042,
-      "totalWinningTicketsRemaining": 1263352,
-      "anyPrizeOddsOneIn": 3.5399999366763972,
+      "totalWinningTicketsClaimed": 1055206,
+      "totalWinningTicketsRemaining": 1260188,
+      "anyPrizeOddsOneIn": 3.540000380895549,
       "topPrizeMultiplier": 66666.7,
       "prizeLevels": [
         {
@@ -3347,38 +3347,38 @@
         {
           "amount": 500,
           "totalPrizes": 15412,
-          "claimedPrizes": 7009,
-          "remainingPrizes": 8403
+          "claimedPrizes": 7026,
+          "remainingPrizes": 8386
         },
         {
           "amount": 300,
           "totalPrizes": 127869,
-          "claimedPrizes": 58564,
-          "remainingPrizes": 69305
+          "claimedPrizes": 58741,
+          "remainingPrizes": 69128
         },
         {
           "amount": 150,
           "totalPrizes": 204963,
-          "claimedPrizes": 93408,
-          "remainingPrizes": 111555
+          "claimedPrizes": 93720,
+          "remainingPrizes": 111243
         },
         {
           "amount": 100,
           "totalPrizes": 410035,
-          "claimedPrizes": 187153,
-          "remainingPrizes": 222882
+          "claimedPrizes": 187716,
+          "remainingPrizes": 222319
         },
         {
           "amount": 50,
           "totalPrizes": 573722,
-          "claimedPrizes": 260771,
-          "remainingPrizes": 312951
+          "claimedPrizes": 261538,
+          "remainingPrizes": 312184
         },
         {
           "amount": 30,
           "totalPrizes": 983286,
-          "claimedPrizes": 445094,
-          "remainingPrizes": 538192
+          "claimedPrizes": 446422,
+          "remainingPrizes": 536864
         }
       ]
     },
@@ -3391,17 +3391,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 8190100,
       "overallOddsOneIn": 3.89,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8194643,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1922798,
+      "topPrizeOddsOneIn": 1918631.5,
       "totalWinningTicketsPrinted": 2106592,
-      "totalWinningTicketsClaimed": 1118007,
-      "totalWinningTicketsRemaining": 988585,
-      "anyPrizeOddsOneIn": 3.8900003540413826,
+      "totalWinningTicketsClaimed": 1120149,
+      "totalWinningTicketsRemaining": 986443,
+      "anyPrizeOddsOneIn": 3.8899997262893042,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -3425,38 +3425,38 @@
         {
           "amount": 500,
           "totalPrizes": 7748,
-          "claimedPrizes": 4167,
-          "remainingPrizes": 3581
+          "claimedPrizes": 4173,
+          "remainingPrizes": 3575
         },
         {
           "amount": 100,
           "totalPrizes": 133012,
-          "claimedPrizes": 71704,
-          "remainingPrizes": 61308
+          "claimedPrizes": 71847,
+          "remainingPrizes": 61165
         },
         {
           "amount": 50,
           "totalPrizes": 163802,
-          "claimedPrizes": 88010,
-          "remainingPrizes": 75792
+          "claimedPrizes": 88179,
+          "remainingPrizes": 75623
         },
         {
           "amount": 30,
           "totalPrizes": 327604,
-          "claimedPrizes": 175447,
-          "remainingPrizes": 152157
+          "claimedPrizes": 175798,
+          "remainingPrizes": 151806
         },
         {
           "amount": 20,
           "totalPrizes": 573378,
-          "claimedPrizes": 306629,
-          "remainingPrizes": 266749
+          "claimedPrizes": 307211,
+          "remainingPrizes": 266167
         },
         {
           "amount": 10,
           "totalPrizes": 900755,
-          "claimedPrizes": 471898,
-          "remainingPrizes": 428857
+          "claimedPrizes": 472789,
+          "remainingPrizes": 427966
         }
       ]
     },
@@ -3469,17 +3469,17 @@
       "ticketPrice": 1,
       "approxTicketsInGame": 16274700,
       "overallOddsOneIn": 4.68,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 16282829,
       "topPrizeAmount": 500,
       "topPrizesPrinted": 40,
       "topPrizesClaimed": 25,
       "topPrizesRemaining": 15,
-      "topPrizeOddsOneIn": 506725.13333333336,
+      "topPrizeOddsOneIn": 504743,
       "totalWinningTicketsPrinted": 3479237,
-      "totalWinningTicketsClaimed": 1855118,
-      "totalWinningTicketsRemaining": 1624119,
-      "anyPrizeOddsOneIn": 4.680000049257474,
+      "totalWinningTicketsClaimed": 1861471,
+      "totalWinningTicketsRemaining": 1617766,
+      "anyPrizeOddsOneIn": 4.680000074176364,
       "topPrizeMultiplier": 500,
       "prizeLevels": [
         {
@@ -3491,56 +3491,56 @@
         {
           "amount": 90,
           "totalPrizes": 1171,
-          "claimedPrizes": 742,
-          "remainingPrizes": 429
+          "claimedPrizes": 744,
+          "remainingPrizes": 427
         },
         {
           "amount": 60,
           "totalPrizes": 1235,
-          "claimedPrizes": 732,
-          "remainingPrizes": 503
+          "claimedPrizes": 735,
+          "remainingPrizes": 500
         },
         {
           "amount": 30,
           "totalPrizes": 5058,
-          "claimedPrizes": 3067,
-          "remainingPrizes": 1991
+          "claimedPrizes": 3081,
+          "remainingPrizes": 1977
         },
         {
           "amount": 20,
           "totalPrizes": 108498,
-          "claimedPrizes": 62982,
-          "remainingPrizes": 45516
+          "claimedPrizes": 63219,
+          "remainingPrizes": 45279
         },
         {
           "amount": 10,
           "totalPrizes": 135690,
-          "claimedPrizes": 80616,
-          "remainingPrizes": 55074
+          "claimedPrizes": 80878,
+          "remainingPrizes": 54812
         },
         {
           "amount": 6,
           "totalPrizes": 189989,
-          "claimedPrizes": 105809,
-          "remainingPrizes": 84180
+          "claimedPrizes": 106216,
+          "remainingPrizes": 83773
         },
         {
           "amount": 3,
           "totalPrizes": 325327,
-          "claimedPrizes": 184812,
-          "remainingPrizes": 140515
+          "claimedPrizes": 185417,
+          "remainingPrizes": 139910
         },
         {
           "amount": 2,
           "totalPrizes": 1084759,
-          "claimedPrizes": 548801,
-          "remainingPrizes": 535958
+          "claimedPrizes": 550689,
+          "remainingPrizes": 534070
         },
         {
           "amount": 1,
           "totalPrizes": 1627470,
-          "claimedPrizes": 867532,
-          "remainingPrizes": 759938
+          "claimedPrizes": 870467,
+          "remainingPrizes": 757003
         }
       ]
     },
@@ -3553,17 +3553,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 10153650,
       "overallOddsOneIn": 4.3,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 10156935,
       "topPrizeAmount": 200000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 4,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 4037059,
+      "topPrizeOddsOneIn": 4032325,
       "totalWinningTicketsPrinted": 2362078,
-      "totalWinningTicketsClaimed": 1423227,
-      "totalWinningTicketsRemaining": 938851,
-      "anyPrizeOddsOneIn": 4.299999680460478,
+      "totalWinningTicketsClaimed": 1424328,
+      "totalWinningTicketsRemaining": 937750,
+      "anyPrizeOddsOneIn": 4.3,
       "topPrizeMultiplier": 40000,
       "prizeLevels": [
         {
@@ -3587,8 +3587,8 @@
         {
           "amount": 500,
           "totalPrizes": 862,
-          "claimedPrizes": 546,
-          "remainingPrizes": 316
+          "claimedPrizes": 547,
+          "remainingPrizes": 315
         },
         {
           "amount": 200,
@@ -3599,38 +3599,38 @@
         {
           "amount": 100,
           "totalPrizes": 21507,
-          "claimedPrizes": 13268,
-          "remainingPrizes": 8239
+          "claimedPrizes": 13276,
+          "remainingPrizes": 8231
         },
         {
           "amount": 50,
           "totalPrizes": 135382,
-          "claimedPrizes": 83218,
-          "remainingPrizes": 52164
+          "claimedPrizes": 83286,
+          "remainingPrizes": 52096
         },
         {
           "amount": 25,
           "totalPrizes": 135382,
-          "claimedPrizes": 83068,
-          "remainingPrizes": 52314
+          "claimedPrizes": 83133,
+          "remainingPrizes": 52249
         },
         {
           "amount": 20,
           "totalPrizes": 236927,
-          "claimedPrizes": 145522,
-          "remainingPrizes": 91405
+          "claimedPrizes": 145635,
+          "remainingPrizes": 91292
         },
         {
           "amount": 10,
           "totalPrizes": 812278,
-          "claimedPrizes": 492469,
-          "remainingPrizes": 319809
+          "claimedPrizes": 492838,
+          "remainingPrizes": 319440
         },
         {
           "amount": 5,
           "totalPrizes": 1015400,
-          "claimedPrizes": 602457,
-          "remainingPrizes": 412943
+          "claimedPrizes": 602934,
+          "remainingPrizes": 412466
         }
       ]
     },
@@ -3643,17 +3643,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 7635950,
       "overallOddsOneIn": 4.09,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 7637879,
       "topPrizeAmount": 500000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 2170498,
+      "topPrizeOddsOneIn": 2164293,
       "totalWinningTicketsPrinted": 1867452,
-      "totalWinningTicketsClaimed": 1336768,
-      "totalWinningTicketsRemaining": 530684,
-      "anyPrizeOddsOneIn": 4.0900008291186465,
+      "totalWinningTicketsClaimed": 1338285,
+      "totalWinningTicketsRemaining": 529167,
+      "anyPrizeOddsOneIn": 4.089999943307122,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -3689,38 +3689,38 @@
         {
           "amount": 200,
           "totalPrizes": 12727,
-          "claimedPrizes": 9191,
-          "remainingPrizes": 3536
+          "claimedPrizes": 9204,
+          "remainingPrizes": 3523
         },
         {
           "amount": 100,
           "totalPrizes": 96977,
-          "claimedPrizes": 70045,
-          "remainingPrizes": 26932
+          "claimedPrizes": 70126,
+          "remainingPrizes": 26851
         },
         {
           "amount": 50,
           "totalPrizes": 152688,
-          "claimedPrizes": 110473,
-          "remainingPrizes": 42215
+          "claimedPrizes": 110597,
+          "remainingPrizes": 42091
         },
         {
           "amount": 30,
           "totalPrizes": 343712,
-          "claimedPrizes": 248349,
-          "remainingPrizes": 95363
+          "claimedPrizes": 248616,
+          "remainingPrizes": 95096
         },
         {
           "amount": 20,
           "totalPrizes": 458090,
-          "claimedPrizes": 329808,
-          "remainingPrizes": 128282
+          "claimedPrizes": 330161,
+          "remainingPrizes": 127929
         },
         {
           "amount": 10,
           "totalPrizes": 801781,
-          "claimedPrizes": 567835,
-          "remainingPrizes": 233946
+          "claimedPrizes": 568514,
+          "remainingPrizes": 233267
         }
       ]
     },
@@ -3733,17 +3733,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 5134275,
       "overallOddsOneIn": 3.74,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5131280,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 1688879,
+      "topPrizeOddsOneIn": 1683972,
       "totalWinningTicketsPrinted": 1372000,
-      "totalWinningTicketsClaimed": 920428,
-      "totalWinningTicketsRemaining": 451572,
-      "anyPrizeOddsOneIn": 3.7399993799438405,
+      "totalWinningTicketsClaimed": 921740,
+      "totalWinningTicketsRemaining": 450260,
+      "anyPrizeOddsOneIn": 3.7399991116243947,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -3773,38 +3773,38 @@
         {
           "amount": 500,
           "totalPrizes": 4299,
-          "claimedPrizes": 2916,
-          "remainingPrizes": 1383
+          "claimedPrizes": 2920,
+          "remainingPrizes": 1379
         },
         {
           "amount": 200,
           "totalPrizes": 58204,
-          "claimedPrizes": 39385,
-          "remainingPrizes": 18819
+          "claimedPrizes": 39435,
+          "remainingPrizes": 18769
         },
         {
           "amount": 100,
           "totalPrizes": 128439,
-          "claimedPrizes": 86818,
-          "remainingPrizes": 41621
+          "claimedPrizes": 86934,
+          "remainingPrizes": 41505
         },
         {
           "amount": 50,
           "totalPrizes": 359514,
-          "claimedPrizes": 241498,
-          "remainingPrizes": 118016
+          "claimedPrizes": 241839,
+          "remainingPrizes": 117675
         },
         {
           "amount": 40,
           "totalPrizes": 308053,
-          "claimedPrizes": 206718,
-          "remainingPrizes": 101335
+          "claimedPrizes": 207014,
+          "remainingPrizes": 101039
         },
         {
           "amount": 20,
           "totalPrizes": 513205,
-          "claimedPrizes": 342898,
-          "remainingPrizes": 170307
+          "claimedPrizes": 343403,
+          "remainingPrizes": 169802
         }
       ]
     },
@@ -3817,17 +3817,17 @@
       "ticketPrice": 2,
       "approxTicketsInGame": 9121125,
       "overallOddsOneIn": 4.87,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 9127997,
       "topPrizeAmount": 30000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 4,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 1721983,
+      "topPrizeOddsOneIn": 1711060,
       "totalWinningTicketsPrinted": 1874332,
-      "totalWinningTicketsClaimed": 1520742,
-      "totalWinningTicketsRemaining": 353590,
-      "anyPrizeOddsOneIn": 4.869999151559716,
+      "totalWinningTicketsClaimed": 1522985,
+      "totalWinningTicketsRemaining": 351347,
+      "anyPrizeOddsOneIn": 4.8700003130808005,
       "topPrizeMultiplier": 15000,
       "prizeLevels": [
         {
@@ -3845,50 +3845,50 @@
         {
           "amount": 500,
           "totalPrizes": 1672,
-          "claimedPrizes": 1411,
-          "remainingPrizes": 261
+          "claimedPrizes": 1413,
+          "remainingPrizes": 259
         },
         {
           "amount": 100,
           "totalPrizes": 3491,
-          "claimedPrizes": 2969,
-          "remainingPrizes": 522
+          "claimedPrizes": 2972,
+          "remainingPrizes": 519
         },
         {
           "amount": 50,
           "totalPrizes": 26596,
-          "claimedPrizes": 22594,
-          "remainingPrizes": 4002
+          "claimedPrizes": 22625,
+          "remainingPrizes": 3971
         },
         {
           "amount": 20,
           "totalPrizes": 91160,
-          "claimedPrizes": 76846,
-          "remainingPrizes": 14314
+          "claimedPrizes": 76946,
+          "remainingPrizes": 14214
         },
         {
           "amount": 15,
           "totalPrizes": 73037,
-          "claimedPrizes": 61154,
-          "remainingPrizes": 11883
+          "claimedPrizes": 61260,
+          "remainingPrizes": 11777
         },
         {
           "amount": 10,
           "totalPrizes": 145870,
-          "claimedPrizes": 120717,
-          "remainingPrizes": 25153
+          "claimedPrizes": 120906,
+          "remainingPrizes": 24964
         },
         {
           "amount": 5,
           "totalPrizes": 583889,
-          "claimedPrizes": 479025,
-          "remainingPrizes": 104864
+          "claimedPrizes": 479730,
+          "remainingPrizes": 104159
         },
         {
           "amount": 2,
           "totalPrizes": 948597,
-          "claimedPrizes": 756007,
-          "remainingPrizes": 192590
+          "claimedPrizes": 757114,
+          "remainingPrizes": 191483
         }
       ]
     },
@@ -3901,17 +3901,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 22347825,
       "overallOddsOneIn": 4.07,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 22347576,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 5,
       "topPrizesRemaining": 5,
-      "topPrizeOddsOneIn": 2231151.2,
+      "topPrizeOddsOneIn": 2220601.8,
       "totalWinningTicketsPrinted": 5490805,
-      "totalWinningTicketsClaimed": 2749833,
-      "totalWinningTicketsRemaining": 2740972,
-      "anyPrizeOddsOneIn": 4.069999985406636,
+      "totalWinningTicketsClaimed": 2762793,
+      "totalWinningTicketsRemaining": 2728012,
+      "anyPrizeOddsOneIn": 4.070000058650768,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -3929,56 +3929,56 @@
         {
           "amount": 500,
           "totalPrizes": 1683,
-          "claimedPrizes": 879,
-          "remainingPrizes": 804
+          "claimedPrizes": 886,
+          "remainingPrizes": 797
         },
         {
           "amount": 200,
           "totalPrizes": 4468,
-          "claimedPrizes": 2295,
-          "remainingPrizes": 2173
+          "claimedPrizes": 2308,
+          "remainingPrizes": 2160
         },
         {
           "amount": 100,
           "totalPrizes": 46657,
-          "claimedPrizes": 24042,
-          "remainingPrizes": 22615
+          "claimedPrizes": 24172,
+          "remainingPrizes": 22485
         },
         {
           "amount": 50,
           "totalPrizes": 223383,
-          "claimedPrizes": 115368,
-          "remainingPrizes": 108015
+          "claimedPrizes": 115921,
+          "remainingPrizes": 107462
         },
         {
           "amount": 25,
           "totalPrizes": 447083,
-          "claimedPrizes": 230018,
-          "remainingPrizes": 217065
+          "claimedPrizes": 231105,
+          "remainingPrizes": 215978
         },
         {
           "amount": 20,
           "totalPrizes": 595900,
-          "claimedPrizes": 306062,
-          "remainingPrizes": 289838
+          "claimedPrizes": 307520,
+          "remainingPrizes": 288380
         },
         {
           "amount": 15,
           "totalPrizes": 893933,
-          "claimedPrizes": 457757,
-          "remainingPrizes": 436176
+          "claimedPrizes": 459938,
+          "remainingPrizes": 433995
         },
         {
           "amount": 10,
           "totalPrizes": 893731,
-          "claimedPrizes": 453794,
-          "remainingPrizes": 439937
+          "claimedPrizes": 455970,
+          "remainingPrizes": 437761
         },
         {
           "amount": 5,
           "totalPrizes": 2383734,
-          "claimedPrizes": 1159494,
-          "remainingPrizes": 1224240
+          "claimedPrizes": 1164849,
+          "remainingPrizes": 1218885
         }
       ]
     },
@@ -3991,17 +3991,17 @@
       "ticketPrice": 3,
       "approxTicketsInGame": 30598275,
       "overallOddsOneIn": 4.38,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 30578510,
       "topPrizeAmount": 50000,
       "topPrizesPrinted": 14,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 12,
-      "topPrizeOddsOneIn": 2386786.5,
+      "topPrizeOddsOneIn": 2382551.3333333335,
       "totalWinningTicketsPrinted": 6981395,
-      "totalWinningTicketsClaimed": 442254,
-      "totalWinningTicketsRemaining": 6539141,
-      "anyPrizeOddsOneIn": 4.38000006422862,
+      "totalWinningTicketsClaimed": 453857,
+      "totalWinningTicketsRemaining": 6527538,
+      "anyPrizeOddsOneIn": 4.379999932593269,
       "topPrizeMultiplier": 16666.7,
       "prizeLevels": [
         {
@@ -4019,74 +4019,74 @@
         {
           "amount": 250,
           "totalPrizes": 4581,
-          "claimedPrizes": 295,
-          "remainingPrizes": 4286
+          "claimedPrizes": 300,
+          "remainingPrizes": 4281
         },
         {
           "amount": 80,
           "totalPrizes": 14293,
-          "claimedPrizes": 968,
-          "remainingPrizes": 13325
+          "claimedPrizes": 995,
+          "remainingPrizes": 13298
         },
         {
           "amount": 50,
           "totalPrizes": 30598,
-          "claimedPrizes": 2061,
-          "remainingPrizes": 28537
+          "claimedPrizes": 2109,
+          "remainingPrizes": 28489
         },
         {
           "amount": 33,
           "totalPrizes": 97792,
-          "claimedPrizes": 6634,
-          "remainingPrizes": 91158
+          "claimedPrizes": 6786,
+          "remainingPrizes": 91006
         },
         {
           "amount": 30,
           "totalPrizes": 204036,
-          "claimedPrizes": 13558,
-          "remainingPrizes": 190478
+          "claimedPrizes": 13869,
+          "remainingPrizes": 190167
         },
         {
           "amount": 20,
           "totalPrizes": 204105,
-          "claimedPrizes": 13560,
-          "remainingPrizes": 190545
+          "claimedPrizes": 13956,
+          "remainingPrizes": 190149
         },
         {
           "amount": 18,
           "totalPrizes": 306200,
-          "claimedPrizes": 20530,
-          "remainingPrizes": 285670
+          "claimedPrizes": 21046,
+          "remainingPrizes": 285154
         },
         {
           "amount": 15,
           "totalPrizes": 611532,
-          "claimedPrizes": 40498,
-          "remainingPrizes": 571034
+          "claimedPrizes": 41598,
+          "remainingPrizes": 569934
         },
         {
           "amount": 10,
           "totalPrizes": 611614,
-          "claimedPrizes": 39496,
-          "remainingPrizes": 572118
+          "claimedPrizes": 40500,
+          "remainingPrizes": 571114
         },
         {
           "amount": 8,
           "totalPrizes": 816038,
-          "claimedPrizes": 52689,
-          "remainingPrizes": 763349
+          "claimedPrizes": 54058,
+          "remainingPrizes": 761980
         },
         {
           "amount": 5,
           "totalPrizes": 1224398,
-          "claimedPrizes": 77345,
-          "remainingPrizes": 1147053
+          "claimedPrizes": 79415,
+          "remainingPrizes": 1144983
         },
         {
           "amount": 3,
           "totalPrizes": 2855990,
-          "claimedPrizes": 174608,
-          "remainingPrizes": 2681382
+          "claimedPrizes": 179213,
+          "remainingPrizes": 2676777
         }
       ]
     },
@@ -4099,17 +4099,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 61191675,
       "overallOddsOneIn": 3.77,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 61124552,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 30,
       "topPrizesClaimed": 6,
       "topPrizesRemaining": 24,
-      "topPrizeOddsOneIn": 1846402.25,
+      "topPrizeOddsOneIn": 1841064.4166666667,
       "totalWinningTicketsPrinted": 16213409,
-      "totalWinningTicketsClaimed": 4459124,
-      "totalWinningTicketsRemaining": 11754285,
-      "anyPrizeOddsOneIn": 3.769999961716089,
+      "totalWinningTicketsClaimed": 4493105,
+      "totalWinningTicketsRemaining": 11720304,
+      "anyPrizeOddsOneIn": 3.7699999931742383,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -4127,50 +4127,50 @@
         {
           "amount": 500,
           "totalPrizes": 6077,
-          "claimedPrizes": 1740,
-          "remainingPrizes": 4337
+          "claimedPrizes": 1757,
+          "remainingPrizes": 4320
         },
         {
           "amount": 200,
           "totalPrizes": 41781,
-          "claimedPrizes": 11985,
-          "remainingPrizes": 29796
+          "claimedPrizes": 12070,
+          "remainingPrizes": 29711
         },
         {
           "amount": 100,
           "totalPrizes": 255538,
-          "claimedPrizes": 72690,
-          "remainingPrizes": 182848
+          "claimedPrizes": 73247,
+          "remainingPrizes": 182291
         },
         {
           "amount": 50,
           "totalPrizes": 815889,
-          "claimedPrizes": 231331,
-          "remainingPrizes": 584558
+          "claimedPrizes": 233167,
+          "remainingPrizes": 582722
         },
         {
           "amount": 20,
           "totalPrizes": 815889,
-          "claimedPrizes": 229947,
-          "remainingPrizes": 585942
+          "claimedPrizes": 231702,
+          "remainingPrizes": 584187
         },
         {
           "amount": 15,
           "totalPrizes": 815889,
-          "claimedPrizes": 229091,
-          "remainingPrizes": 586798
+          "claimedPrizes": 230798,
+          "remainingPrizes": 585091
         },
         {
           "amount": 10,
           "totalPrizes": 6119173,
-          "claimedPrizes": 1700552,
-          "remainingPrizes": 4418621
+          "claimedPrizes": 1713587,
+          "remainingPrizes": 4405586
         },
         {
           "amount": 5,
           "totalPrizes": 7342990,
-          "claimedPrizes": 1981743,
-          "remainingPrizes": 5361247
+          "claimedPrizes": 1996732,
+          "remainingPrizes": 5346258
         }
       ]
     },
@@ -4183,17 +4183,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 7249200,
       "overallOddsOneIn": 4.28,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 7242098,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1525597.5,
+      "topPrizeOddsOneIn": 1523504.5,
       "totalWinningTicketsPrinted": 1692079,
-      "totalWinningTicketsClaimed": 979183,
-      "totalWinningTicketsRemaining": 712896,
-      "anyPrizeOddsOneIn": 4.280000168327498,
+      "totalWinningTicketsClaimed": 980161,
+      "totalWinningTicketsRemaining": 711918,
+      "anyPrizeOddsOneIn": 4.2799999438137535,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -4211,50 +4211,50 @@
         {
           "amount": 500,
           "totalPrizes": 2180,
-          "claimedPrizes": 1278,
-          "remainingPrizes": 902
+          "claimedPrizes": 1279,
+          "remainingPrizes": 901
         },
         {
           "amount": 250,
           "totalPrizes": 7662,
-          "claimedPrizes": 4571,
-          "remainingPrizes": 3091
+          "claimedPrizes": 4574,
+          "remainingPrizes": 3088
         },
         {
           "amount": 100,
           "totalPrizes": 16162,
-          "claimedPrizes": 9610,
-          "remainingPrizes": 6552
+          "claimedPrizes": 9616,
+          "remainingPrizes": 6546
         },
         {
           "amount": 50,
           "totalPrizes": 42280,
-          "claimedPrizes": 25150,
-          "remainingPrizes": 17130
+          "claimedPrizes": 25177,
+          "remainingPrizes": 17103
         },
         {
           "amount": 20,
           "totalPrizes": 309310,
-          "claimedPrizes": 181235,
-          "remainingPrizes": 128075
+          "claimedPrizes": 181421,
+          "remainingPrizes": 127889
         },
         {
           "amount": 15,
           "totalPrizes": 270733,
-          "claimedPrizes": 158484,
-          "remainingPrizes": 112249
+          "claimedPrizes": 158621,
+          "remainingPrizes": 112112
         },
         {
           "amount": 10,
           "totalPrizes": 347844,
-          "claimedPrizes": 202424,
-          "remainingPrizes": 145420
+          "claimedPrizes": 202618,
+          "remainingPrizes": 145226
         },
         {
           "amount": 5,
           "totalPrizes": 695852,
-          "claimedPrizes": 396402,
-          "remainingPrizes": 299450
+          "claimedPrizes": 396826,
+          "remainingPrizes": 299026
         }
       ]
     },
@@ -4267,17 +4267,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 8195900,
       "overallOddsOneIn": 3.87,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8189949,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 3,
-      "topPrizeOddsOneIn": 2199563.6666666665,
+      "topPrizeOddsOneIn": 2185079.3333333335,
       "totalWinningTicketsPrinted": 2116266,
-      "totalWinningTicketsClaimed": 411178,
-      "totalWinningTicketsRemaining": 1705088,
-      "anyPrizeOddsOneIn": 3.8700002580511974,
+      "totalWinningTicketsClaimed": 422406,
+      "totalWinningTicketsRemaining": 1693860,
+      "anyPrizeOddsOneIn": 3.8699998819264874,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -4301,44 +4301,44 @@
         {
           "amount": 500,
           "totalPrizes": 3412,
-          "claimedPrizes": 639,
-          "remainingPrizes": 2773
+          "claimedPrizes": 662,
+          "remainingPrizes": 2750
         },
         {
           "amount": 200,
           "totalPrizes": 22863,
-          "claimedPrizes": 4490,
-          "remainingPrizes": 18373
+          "claimedPrizes": 4606,
+          "remainingPrizes": 18257
         },
         {
           "amount": 100,
           "totalPrizes": 81935,
-          "claimedPrizes": 16233,
-          "remainingPrizes": 65702
+          "claimedPrizes": 16675,
+          "remainingPrizes": 65260
         },
         {
           "amount": 50,
           "totalPrizes": 245895,
-          "claimedPrizes": 48668,
-          "remainingPrizes": 197227
+          "claimedPrizes": 49992,
+          "remainingPrizes": 195903
         },
         {
           "amount": 30,
           "totalPrizes": 327851,
-          "claimedPrizes": 64472,
-          "remainingPrizes": 263379
+          "claimedPrizes": 66292,
+          "remainingPrizes": 261559
         },
         {
           "amount": 20,
           "totalPrizes": 532628,
-          "claimedPrizes": 104506,
-          "remainingPrizes": 428122
+          "claimedPrizes": 107298,
+          "remainingPrizes": 425330
         },
         {
           "amount": 10,
           "totalPrizes": 901643,
-          "claimedPrizes": 172160,
-          "remainingPrizes": 729483
+          "claimedPrizes": 176871,
+          "remainingPrizes": 724772
         }
       ]
     },
@@ -4351,17 +4351,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 5092500,
       "overallOddsOneIn": null,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": null,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 4,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 637675,
+      "topPrizeOddsOneIn": 634432,
       "totalWinningTicketsPrinted": 1257801,
-      "totalWinningTicketsClaimed": 1100301,
-      "totalWinningTicketsRemaining": 157500,
-      "anyPrizeOddsOneIn": 4.048730158730159,
+      "totalWinningTicketsClaimed": 1101102,
+      "totalWinningTicketsRemaining": 156699,
+      "anyPrizeOddsOneIn": 4.048730368413327,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -4385,56 +4385,56 @@
         {
           "amount": 500,
           "totalPrizes": 649,
-          "claimedPrizes": 577,
-          "remainingPrizes": 72
+          "claimedPrizes": 578,
+          "remainingPrizes": 71
         },
         {
           "amount": 200,
           "totalPrizes": 2132,
-          "claimedPrizes": 1936,
-          "remainingPrizes": 196
+          "claimedPrizes": 1942,
+          "remainingPrizes": 190
         },
         {
           "amount": 100,
           "totalPrizes": 10641,
-          "claimedPrizes": 9500,
-          "remainingPrizes": 1141
+          "claimedPrizes": 9507,
+          "remainingPrizes": 1134
         },
         {
           "amount": 50,
           "totalPrizes": 44878,
-          "claimedPrizes": 40668,
-          "remainingPrizes": 4210
+          "claimedPrizes": 40696,
+          "remainingPrizes": 4182
         },
         {
           "amount": 25,
           "totalPrizes": 67994,
-          "claimedPrizes": 60484,
-          "remainingPrizes": 7510
+          "claimedPrizes": 60529,
+          "remainingPrizes": 7465
         },
         {
           "amount": 20,
           "totalPrizes": 169676,
-          "claimedPrizes": 151011,
-          "remainingPrizes": 18665
+          "claimedPrizes": 151120,
+          "remainingPrizes": 18556
         },
         {
           "amount": 15,
           "totalPrizes": 113123,
-          "claimedPrizes": 100230,
-          "remainingPrizes": 12893
+          "claimedPrizes": 100302,
+          "remainingPrizes": 12821
         },
         {
           "amount": 10,
           "totalPrizes": 339575,
-          "claimedPrizes": 299324,
-          "remainingPrizes": 40251
+          "claimedPrizes": 299543,
+          "remainingPrizes": 40032
         },
         {
           "amount": 5,
           "totalPrizes": 509108,
-          "claimedPrizes": 436550,
-          "remainingPrizes": 72558
+          "claimedPrizes": 436864,
+          "remainingPrizes": 72244
         }
       ]
     },
@@ -4447,17 +4447,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 30589600,
       "overallOddsOneIn": 3.54,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 30603165,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 9,
-      "topPrizeOddsOneIn": 3097456,
+      "topPrizeOddsOneIn": 3090557.222222222,
       "totalWinningTicketsPrinted": 8644962,
-      "totalWinningTicketsClaimed": 770074,
-      "totalWinningTicketsRemaining": 7874888,
-      "anyPrizeOddsOneIn": 3.540000060953248,
+      "totalWinningTicketsClaimed": 787613,
+      "totalWinningTicketsRemaining": 7857349,
+      "anyPrizeOddsOneIn": 3.5399999414560814,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -4481,50 +4481,50 @@
         {
           "amount": 500,
           "totalPrizes": 5655,
-          "claimedPrizes": 556,
-          "remainingPrizes": 5099
+          "claimedPrizes": 566,
+          "remainingPrizes": 5089
         },
         {
           "amount": 200,
           "totalPrizes": 67611,
-          "claimedPrizes": 6179,
-          "remainingPrizes": 61432
+          "claimedPrizes": 6333,
+          "remainingPrizes": 61278
         },
         {
           "amount": 100,
           "totalPrizes": 310858,
-          "claimedPrizes": 28255,
-          "remainingPrizes": 282603
+          "claimedPrizes": 28926,
+          "remainingPrizes": 281932
         },
         {
           "amount": 50,
           "totalPrizes": 611792,
-          "claimedPrizes": 55539,
-          "remainingPrizes": 556253
+          "claimedPrizes": 56821,
+          "remainingPrizes": 554971
         },
         {
           "amount": 30,
           "totalPrizes": 1835376,
-          "claimedPrizes": 166349,
-          "remainingPrizes": 1669027
+          "claimedPrizes": 170146,
+          "remainingPrizes": 1665230
         },
         {
           "amount": 20,
           "totalPrizes": 1223584,
-          "claimedPrizes": 109913,
-          "remainingPrizes": 1113671
+          "claimedPrizes": 112449,
+          "remainingPrizes": 1111135
         },
         {
           "amount": 15,
           "totalPrizes": 1223642,
-          "claimedPrizes": 108195,
-          "remainingPrizes": 1115447
+          "claimedPrizes": 110594,
+          "remainingPrizes": 1113048
         },
         {
           "amount": 10,
           "totalPrizes": 3364769,
-          "claimedPrizes": 294953,
-          "remainingPrizes": 3069816
+          "claimedPrizes": 301643,
+          "remainingPrizes": 3063126
         }
       ]
     },
@@ -4537,17 +4537,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 6089625,
       "overallOddsOneIn": 3.93,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6084332,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 3,
-      "topPrizeOddsOneIn": 1706225.3333333333,
+      "topPrizeOddsOneIn": 1697478.3333333333,
       "totalWinningTicketsPrinted": 1548176,
-      "totalWinningTicketsClaimed": 245714,
-      "totalWinningTicketsRemaining": 1302462,
-      "anyPrizeOddsOneIn": 3.9300002610440843,
+      "totalWinningTicketsClaimed": 252391,
+      "totalWinningTicketsRemaining": 1295785,
+      "anyPrizeOddsOneIn": 3.9299999614133516,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -4571,32 +4571,32 @@
         {
           "amount": 500,
           "totalPrizes": 5071,
-          "claimedPrizes": 830,
-          "remainingPrizes": 4241
+          "claimedPrizes": 848,
+          "remainingPrizes": 4223
         },
         {
           "amount": 200,
           "totalPrizes": 81449,
-          "claimedPrizes": 12948,
-          "remainingPrizes": 68501
+          "claimedPrizes": 13328,
+          "remainingPrizes": 68121
         },
         {
           "amount": 100,
           "totalPrizes": 304631,
-          "claimedPrizes": 49225,
-          "remainingPrizes": 255406
+          "claimedPrizes": 50563,
+          "remainingPrizes": 254068
         },
         {
           "amount": 50,
           "totalPrizes": 486927,
-          "claimedPrizes": 77804,
-          "remainingPrizes": 409123
+          "claimedPrizes": 79825,
+          "remainingPrizes": 407102
         },
         {
           "amount": 20,
           "totalPrizes": 669875,
-          "claimedPrizes": 104880,
-          "remainingPrizes": 564995
+          "claimedPrizes": 107800,
+          "remainingPrizes": 562075
         }
       ]
     },
@@ -4609,17 +4609,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 14800925,
       "overallOddsOneIn": 3.41,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 14810404,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 6,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 2373469,
+      "topPrizeOddsOneIn": 2364693.5,
       "totalWinningTicketsPrinted": 4343227,
-      "totalWinningTicketsClaimed": 1559099,
-      "totalWinningTicketsRemaining": 2784128,
-      "anyPrizeOddsOneIn": 3.4099998275941337,
+      "totalWinningTicketsClaimed": 1569393,
+      "totalWinningTicketsRemaining": 2773834,
+      "anyPrizeOddsOneIn": 3.4100000216307103,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -4643,44 +4643,44 @@
         {
           "amount": 500,
           "totalPrizes": 10476,
-          "claimedPrizes": 3837,
-          "remainingPrizes": 6639
+          "claimedPrizes": 3850,
+          "remainingPrizes": 6626
         },
         {
           "amount": 200,
           "totalPrizes": 123293,
-          "claimedPrizes": 44520,
-          "remainingPrizes": 78773
+          "claimedPrizes": 44845,
+          "remainingPrizes": 78448
         },
         {
           "amount": 150,
           "totalPrizes": 64749,
-          "claimedPrizes": 23359,
-          "remainingPrizes": 41390
+          "claimedPrizes": 23505,
+          "remainingPrizes": 41244
         },
         {
           "amount": 100,
           "totalPrizes": 690781,
-          "claimedPrizes": 249927,
-          "remainingPrizes": 440854
+          "claimedPrizes": 251558,
+          "remainingPrizes": 439223
         },
         {
           "amount": 50,
           "totalPrizes": 788958,
-          "claimedPrizes": 285927,
-          "remainingPrizes": 503031
+          "claimedPrizes": 287789,
+          "remainingPrizes": 501169
         },
         {
           "amount": 40,
           "totalPrizes": 690950,
-          "claimedPrizes": 249626,
-          "remainingPrizes": 441324
+          "claimedPrizes": 251246,
+          "remainingPrizes": 439704
         },
         {
           "amount": 20,
           "totalPrizes": 1973738,
-          "claimedPrizes": 701817,
-          "remainingPrizes": 1271921
+          "claimedPrizes": 706514,
+          "remainingPrizes": 1267224
         }
       ]
     },
@@ -4693,17 +4693,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 9908250,
       "overallOddsOneIn": 3.8,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 9909697,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 0,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 1571232.5,
+      "topPrizeOddsOneIn": 1568140.25,
       "totalWinningTicketsPrinted": 2607815,
-      "totalWinningTicketsClaimed": 953886,
-      "totalWinningTicketsRemaining": 1653929,
-      "anyPrizeOddsOneIn": 3.7999998790758247,
+      "totalWinningTicketsClaimed": 957141,
+      "totalWinningTicketsRemaining": 1650674,
+      "anyPrizeOddsOneIn": 3.799999878837372,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -4727,38 +4727,38 @@
         {
           "amount": 100,
           "totalPrizes": 6632,
-          "claimedPrizes": 2508,
-          "remainingPrizes": 4124
+          "claimedPrizes": 2517,
+          "remainingPrizes": 4115
         },
         {
           "amount": 50,
           "totalPrizes": 68821,
-          "claimedPrizes": 26151,
-          "remainingPrizes": 42670
+          "claimedPrizes": 26236,
+          "remainingPrizes": 42585
         },
         {
           "amount": 20,
           "totalPrizes": 396370,
-          "claimedPrizes": 147817,
-          "remainingPrizes": 248553
+          "claimedPrizes": 148336,
+          "remainingPrizes": 248034
         },
         {
           "amount": 15,
           "totalPrizes": 396330,
-          "claimedPrizes": 147313,
-          "remainingPrizes": 249017
+          "claimedPrizes": 147768,
+          "remainingPrizes": 248562
         },
         {
           "amount": 10,
           "totalPrizes": 506378,
-          "claimedPrizes": 186510,
-          "remainingPrizes": 319868
+          "claimedPrizes": 187148,
+          "remainingPrizes": 319230
         },
         {
           "amount": 5,
           "totalPrizes": 1232988,
-          "claimedPrizes": 443477,
-          "remainingPrizes": 789511
+          "claimedPrizes": 445026,
+          "remainingPrizes": 787962
         }
       ]
     },
@@ -4771,17 +4771,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 5472750,
       "overallOddsOneIn": 3.77,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5471914,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1389571,
+      "topPrizeOddsOneIn": 1385311,
       "totalWinningTicketsPrinted": 1451436,
-      "totalWinningTicketsClaimed": 714263,
-      "totalWinningTicketsRemaining": 737173,
-      "anyPrizeOddsOneIn": 3.769999715127928,
+      "totalWinningTicketsClaimed": 716523,
+      "totalWinningTicketsRemaining": 734913,
+      "anyPrizeOddsOneIn": 3.769999986392947,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -4805,32 +4805,32 @@
         {
           "amount": 100,
           "totalPrizes": 20954,
-          "claimedPrizes": 10721,
-          "remainingPrizes": 10233
+          "claimedPrizes": 10756,
+          "remainingPrizes": 10198
         },
         {
           "amount": 50,
           "totalPrizes": 42891,
-          "claimedPrizes": 21694,
-          "remainingPrizes": 21197
+          "claimedPrizes": 21767,
+          "remainingPrizes": 21124
         },
         {
           "amount": 20,
           "totalPrizes": 145940,
-          "claimedPrizes": 73497,
-          "remainingPrizes": 72443
+          "claimedPrizes": 73760,
+          "remainingPrizes": 72180
         },
         {
           "amount": 10,
           "totalPrizes": 656742,
-          "claimedPrizes": 325077,
-          "remainingPrizes": 331665
+          "claimedPrizes": 326052,
+          "remainingPrizes": 330690
         },
         {
           "amount": 5,
           "totalPrizes": 583736,
-          "claimedPrizes": 282674,
-          "remainingPrizes": 301062
+          "claimedPrizes": 283588,
+          "remainingPrizes": 300148
         }
       ]
     },
@@ -4843,17 +4843,17 @@
       "ticketPrice": 2,
       "approxTicketsInGame": 24413750,
       "overallOddsOneIn": 4.8,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 24399874,
       "topPrizeAmount": 30000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 8,
-      "topPrizeOddsOneIn": 2162851.25,
+      "topPrizeOddsOneIn": 2155414.25,
       "totalWinningTicketsPrinted": 5083307,
-      "totalWinningTicketsClaimed": 1478555,
-      "totalWinningTicketsRemaining": 3604752,
-      "anyPrizeOddsOneIn": 4.800000110964638,
+      "totalWinningTicketsClaimed": 1490950,
+      "totalWinningTicketsRemaining": 3592357,
+      "anyPrizeOddsOneIn": 4.800000111347508,
       "topPrizeMultiplier": 15000,
       "prizeLevels": [
         {
@@ -4877,62 +4877,62 @@
         {
           "amount": 500,
           "totalPrizes": 934,
-          "claimedPrizes": 288,
-          "remainingPrizes": 646
+          "claimedPrizes": 290,
+          "remainingPrizes": 644
         },
         {
           "amount": 200,
           "totalPrizes": 10172,
-          "claimedPrizes": 3189,
-          "remainingPrizes": 6983
+          "claimedPrizes": 3204,
+          "remainingPrizes": 6968
         },
         {
           "amount": 50,
           "totalPrizes": 91610,
-          "claimedPrizes": 28705,
-          "remainingPrizes": 62905
+          "claimedPrizes": 28944,
+          "remainingPrizes": 62666
         },
         {
           "amount": 20,
           "totalPrizes": 195310,
-          "claimedPrizes": 59596,
-          "remainingPrizes": 135714
+          "claimedPrizes": 60106,
+          "remainingPrizes": 135204
         },
         {
           "amount": 15,
           "totalPrizes": 195310,
-          "claimedPrizes": 60044,
-          "remainingPrizes": 135266
+          "claimedPrizes": 60536,
+          "remainingPrizes": 134774
         },
         {
           "amount": 10,
           "totalPrizes": 488243,
-          "claimedPrizes": 145555,
-          "remainingPrizes": 342688
+          "claimedPrizes": 146783,
+          "remainingPrizes": 341460
         },
         {
           "amount": 8,
           "totalPrizes": 97622,
-          "claimedPrizes": 28983,
-          "remainingPrizes": 68639
+          "claimedPrizes": 29208,
+          "remainingPrizes": 68414
         },
         {
           "amount": 5,
           "totalPrizes": 293062,
-          "claimedPrizes": 86714,
-          "remainingPrizes": 206348
+          "claimedPrizes": 87424,
+          "remainingPrizes": 205638
         },
         {
           "amount": 4,
           "totalPrizes": 1367170,
-          "claimedPrizes": 398991,
-          "remainingPrizes": 968179
+          "claimedPrizes": 402347,
+          "remainingPrizes": 964823
         },
         {
           "amount": 2,
           "totalPrizes": 2343720,
-          "claimedPrizes": 666448,
-          "remainingPrizes": 1677272
+          "claimedPrizes": 672066,
+          "remainingPrizes": 1671654
         }
       ]
     },
@@ -4945,17 +4945,17 @@
       "ticketPrice": 50,
       "approxTicketsInGame": 8199300,
       "overallOddsOneIn": 3.21,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8199656,
       "topPrizeAmount": 3000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 0,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 1873141,
+      "topPrizeOddsOneIn": 1867982.5,
       "totalWinningTicketsPrinted": 2554410,
-      "totalWinningTicketsClaimed": 220278,
-      "totalWinningTicketsRemaining": 2334132,
-      "anyPrizeOddsOneIn": 3.2100001199589396,
+      "totalWinningTicketsClaimed": 226706,
+      "totalWinningTicketsRemaining": 2327704,
+      "anyPrizeOddsOneIn": 3.210000068737262,
       "topPrizeMultiplier": 60000,
       "prizeLevels": [
         {
@@ -4991,50 +4991,50 @@
         {
           "amount": 500,
           "totalPrizes": 40939,
-          "claimedPrizes": 3543,
-          "remainingPrizes": 37396
+          "claimedPrizes": 3645,
+          "remainingPrizes": 37294
         },
         {
           "amount": 300,
           "totalPrizes": 51346,
-          "claimedPrizes": 4417,
-          "remainingPrizes": 46929
+          "claimedPrizes": 4538,
+          "remainingPrizes": 46808
         },
         {
           "amount": 250,
           "totalPrizes": 205019,
-          "claimedPrizes": 17623,
-          "remainingPrizes": 187396
+          "claimedPrizes": 18135,
+          "remainingPrizes": 186884
         },
         {
           "amount": 200,
           "totalPrizes": 204907,
-          "claimedPrizes": 17589,
-          "remainingPrizes": 187318
+          "claimedPrizes": 18120,
+          "remainingPrizes": 186787
         },
         {
           "amount": 150,
           "totalPrizes": 409965,
-          "claimedPrizes": 35598,
-          "remainingPrizes": 374367
+          "claimedPrizes": 36647,
+          "remainingPrizes": 373318
         },
         {
           "amount": 100,
           "totalPrizes": 409886,
-          "claimedPrizes": 35653,
-          "remainingPrizes": 374233
+          "claimedPrizes": 36660,
+          "remainingPrizes": 373226
         },
         {
           "amount": 75,
           "totalPrizes": 410044,
-          "claimedPrizes": 35230,
-          "remainingPrizes": 374814
+          "claimedPrizes": 36270,
+          "remainingPrizes": 373774
         },
         {
           "amount": 50,
           "totalPrizes": 820009,
-          "claimedPrizes": 70453,
-          "remainingPrizes": 749556
+          "claimedPrizes": 72519,
+          "remainingPrizes": 747490
         }
       ]
     },
@@ -5047,17 +5047,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 25701775,
       "overallOddsOneIn": 3.29,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 25721312,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 10,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 8,
-      "topPrizeOddsOneIn": 2391291.625,
+      "topPrizeOddsOneIn": 2384310.75,
       "totalWinningTicketsPrinted": 7818028,
-      "totalWinningTicketsClaimed": 2003337,
-      "totalWinningTicketsRemaining": 5814691,
-      "anyPrizeOddsOneIn": 3.289999932928508,
+      "totalWinningTicketsClaimed": 2020312,
+      "totalWinningTicketsRemaining": 5797716,
+      "anyPrizeOddsOneIn": 3.2900000620934176,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -5087,56 +5087,56 @@
         {
           "amount": 500,
           "totalPrizes": 12035,
-          "claimedPrizes": 3110,
-          "remainingPrizes": 8925
+          "claimedPrizes": 3142,
+          "remainingPrizes": 8893
         },
         {
           "amount": 250,
           "totalPrizes": 66748,
-          "claimedPrizes": 17157,
-          "remainingPrizes": 49591
+          "claimedPrizes": 17297,
+          "remainingPrizes": 49451
         },
         {
           "amount": 200,
           "totalPrizes": 185051,
-          "claimedPrizes": 47423,
-          "remainingPrizes": 137628
+          "claimedPrizes": 47793,
+          "remainingPrizes": 137258
         },
         {
           "amount": 150,
           "totalPrizes": 205886,
-          "claimedPrizes": 53047,
-          "remainingPrizes": 152839
+          "claimedPrizes": 53470,
+          "remainingPrizes": 152416
         },
         {
           "amount": 100,
           "totalPrizes": 919945,
-          "claimedPrizes": 236398,
-          "remainingPrizes": 683547
+          "claimedPrizes": 238412,
+          "remainingPrizes": 681533
         },
         {
           "amount": 50,
           "totalPrizes": 1028071,
-          "claimedPrizes": 264732,
-          "remainingPrizes": 763339
+          "claimedPrizes": 267002,
+          "remainingPrizes": 761069
         },
         {
           "amount": 40,
           "totalPrizes": 514059,
-          "claimedPrizes": 132319,
-          "remainingPrizes": 381740
+          "claimedPrizes": 133429,
+          "remainingPrizes": 380630
         },
         {
           "amount": 30,
           "totalPrizes": 1799106,
-          "claimedPrizes": 461291,
-          "remainingPrizes": 1337815
+          "claimedPrizes": 465176,
+          "remainingPrizes": 1333930
         },
         {
           "amount": 20,
           "totalPrizes": 3084150,
-          "claimedPrizes": 787175,
-          "remainingPrizes": 2296975
+          "claimedPrizes": 793906,
+          "remainingPrizes": 2290244
         }
       ]
     },
@@ -5149,17 +5149,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 11207850,
       "overallOddsOneIn": 4.23,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 11199513,
       "topPrizeAmount": 200000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 3,
-      "topPrizeOddsOneIn": 1770950,
+      "topPrizeOddsOneIn": 1759340.3333333333,
       "totalWinningTicketsPrinted": 2647639,
-      "totalWinningTicketsClaimed": 1391646,
-      "totalWinningTicketsRemaining": 1255993,
-      "anyPrizeOddsOneIn": 4.229999689488715,
+      "totalWinningTicketsClaimed": 1399880,
+      "totalWinningTicketsRemaining": 1247759,
+      "anyPrizeOddsOneIn": 4.230000344617831,
       "topPrizeMultiplier": 40000,
       "prizeLevels": [
         {
@@ -5183,50 +5183,50 @@
         {
           "amount": 500,
           "totalPrizes": 1424,
-          "claimedPrizes": 775,
-          "remainingPrizes": 649
+          "claimedPrizes": 777,
+          "remainingPrizes": 647
         },
         {
           "amount": 200,
           "totalPrizes": 2912,
-          "claimedPrizes": 1577,
-          "remainingPrizes": 1335
+          "claimedPrizes": 1587,
+          "remainingPrizes": 1325
         },
         {
           "amount": 100,
           "totalPrizes": 27941,
-          "claimedPrizes": 15259,
-          "remainingPrizes": 12682
+          "claimedPrizes": 15354,
+          "remainingPrizes": 12587
         },
         {
           "amount": 50,
           "totalPrizes": 149438,
-          "claimedPrizes": 81391,
-          "remainingPrizes": 68047
+          "claimedPrizes": 81866,
+          "remainingPrizes": 67572
         },
         {
           "amount": 25,
           "totalPrizes": 149400,
-          "claimedPrizes": 81018,
-          "remainingPrizes": 68382
+          "claimedPrizes": 81472,
+          "remainingPrizes": 67928
         },
         {
           "amount": 20,
           "totalPrizes": 448352,
-          "claimedPrizes": 241871,
-          "remainingPrizes": 206481
+          "claimedPrizes": 243320,
+          "remainingPrizes": 205032
         },
         {
           "amount": 10,
           "totalPrizes": 709807,
-          "claimedPrizes": 375150,
-          "remainingPrizes": 334657
+          "claimedPrizes": 377417,
+          "remainingPrizes": 332390
         },
         {
           "amount": 5,
           "totalPrizes": 1158249,
-          "claimedPrizes": 594545,
-          "remainingPrizes": 563704
+          "claimedPrizes": 598027,
+          "remainingPrizes": 560222
         }
       ]
     },
@@ -5239,17 +5239,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 8109400,
       "overallOddsOneIn": 3.83,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8117294,
       "topPrizeAmount": 500000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1937223.5,
+      "topPrizeOddsOneIn": 1925463.5,
       "totalWinningTicketsPrinted": 2119398,
-      "totalWinningTicketsClaimed": 1107793,
-      "totalWinningTicketsRemaining": 1011605,
-      "anyPrizeOddsOneIn": 3.8299998517207805,
+      "totalWinningTicketsClaimed": 1113934,
+      "totalWinningTicketsRemaining": 1005464,
+      "anyPrizeOddsOneIn": 3.829999880652117,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -5273,44 +5273,44 @@
         {
           "amount": 500,
           "totalPrizes": 1701,
-          "claimedPrizes": 875,
-          "remainingPrizes": 826
+          "claimedPrizes": 880,
+          "remainingPrizes": 821
         },
         {
           "amount": 200,
           "totalPrizes": 16196,
-          "claimedPrizes": 8647,
-          "remainingPrizes": 7549
+          "claimedPrizes": 8706,
+          "remainingPrizes": 7490
         },
         {
           "amount": 100,
           "totalPrizes": 73862,
-          "claimedPrizes": 39178,
-          "remainingPrizes": 34684
+          "claimedPrizes": 39363,
+          "remainingPrizes": 34499
         },
         {
           "amount": 50,
           "totalPrizes": 202658,
-          "claimedPrizes": 107846,
-          "remainingPrizes": 94812
+          "claimedPrizes": 108447,
+          "remainingPrizes": 94211
         },
         {
           "amount": 30,
           "totalPrizes": 446069,
-          "claimedPrizes": 236065,
-          "remainingPrizes": 210004
+          "claimedPrizes": 237420,
+          "remainingPrizes": 208649
         },
         {
           "amount": 20,
           "totalPrizes": 567753,
-          "claimedPrizes": 296749,
-          "remainingPrizes": 271004
+          "claimedPrizes": 298387,
+          "remainingPrizes": 269366
         },
         {
           "amount": 10,
           "totalPrizes": 810939,
-          "claimedPrizes": 418327,
-          "remainingPrizes": 392612
+          "claimedPrizes": 420625,
+          "remainingPrizes": 390314
         }
       ]
     },
@@ -5323,17 +5323,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 6111975,
       "overallOddsOneIn": 3.44,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6115126,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1651140,
+      "topPrizeOddsOneIn": 1642710,
       "totalWinningTicketsPrinted": 1777653,
-      "totalWinningTicketsClaimed": 817688,
-      "totalWinningTicketsRemaining": 959965,
-      "anyPrizeOddsOneIn": 3.4400004166818583,
+      "totalWinningTicketsClaimed": 822589,
+      "totalWinningTicketsRemaining": 955064,
+      "anyPrizeOddsOneIn": 3.43999983247196,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -5357,38 +5357,38 @@
         {
           "amount": 500,
           "totalPrizes": 3823,
-          "claimedPrizes": 1791,
-          "remainingPrizes": 2032
+          "claimedPrizes": 1800,
+          "remainingPrizes": 2023
         },
         {
           "amount": 200,
           "totalPrizes": 62124,
-          "claimedPrizes": 28702,
-          "remainingPrizes": 33422
+          "claimedPrizes": 28858,
+          "remainingPrizes": 33266
         },
         {
           "amount": 100,
           "totalPrizes": 244479,
-          "claimedPrizes": 113478,
-          "remainingPrizes": 131001
+          "claimedPrizes": 114140,
+          "remainingPrizes": 130339
         },
         {
           "amount": 50,
           "totalPrizes": 305730,
-          "claimedPrizes": 140821,
-          "remainingPrizes": 164909
+          "claimedPrizes": 141662,
+          "remainingPrizes": 164068
         },
         {
           "amount": 40,
           "totalPrizes": 488770,
-          "claimedPrizes": 225425,
-          "remainingPrizes": 263345
+          "claimedPrizes": 226821,
+          "remainingPrizes": 261949
         },
         {
           "amount": 20,
           "totalPrizes": 672458,
-          "claimedPrizes": 307354,
-          "remainingPrizes": 365104
+          "claimedPrizes": 309191,
+          "remainingPrizes": 363267
         }
       ]
     },
@@ -5401,17 +5401,17 @@
       "ticketPrice": 50,
       "approxTicketsInGame": 4610380,
       "overallOddsOneIn": 3.26,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 4611485,
       "topPrizeAmount": 2500000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1448061,
+      "topPrizeOddsOneIn": 1442561.5,
       "totalWinningTicketsPrinted": 1414566,
-      "totalWinningTicketsClaimed": 526185,
-      "totalWinningTicketsRemaining": 888381,
-      "anyPrizeOddsOneIn": 3.25999993246141,
+      "totalWinningTicketsClaimed": 529559,
+      "totalWinningTicketsRemaining": 885007,
+      "anyPrizeOddsOneIn": 3.2600002033882216,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -5441,38 +5441,38 @@
         {
           "amount": 500,
           "totalPrizes": 38372,
-          "claimedPrizes": 14306,
-          "remainingPrizes": 24066
+          "claimedPrizes": 14388,
+          "remainingPrizes": 23984
         },
         {
           "amount": 350,
           "totalPrizes": 42572,
-          "claimedPrizes": 15949,
-          "remainingPrizes": 26623
+          "claimedPrizes": 16043,
+          "remainingPrizes": 26529
         },
         {
           "amount": 250,
           "totalPrizes": 65464,
-          "claimedPrizes": 24316,
-          "remainingPrizes": 41148
+          "claimedPrizes": 24454,
+          "remainingPrizes": 41010
         },
         {
           "amount": 150,
           "totalPrizes": 345854,
-          "claimedPrizes": 129371,
-          "remainingPrizes": 216483
+          "claimedPrizes": 130191,
+          "remainingPrizes": 215663
         },
         {
           "amount": 100,
           "totalPrizes": 403314,
-          "claimedPrizes": 149924,
-          "remainingPrizes": 253390
+          "claimedPrizes": 150923,
+          "remainingPrizes": 252391
         },
         {
           "amount": 50,
           "totalPrizes": 518611,
-          "claimedPrizes": 192184,
-          "remainingPrizes": 326427
+          "claimedPrizes": 193425,
+          "remainingPrizes": 325186
         }
       ]
     },
@@ -5485,17 +5485,17 @@
       "ticketPrice": 2,
       "approxTicketsInGame": 9287750,
       "overallOddsOneIn": 4.28,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 9288713,
       "topPrizeAmount": 30000,
       "topPrizesPrinted": 6,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 3,
-      "topPrizeOddsOneIn": 1873146.3333333333,
+      "topPrizeOddsOneIn": 1865958.6666666667,
       "totalWinningTicketsPrinted": 2170260,
-      "totalWinningTicketsClaimed": 857307,
-      "totalWinningTicketsRemaining": 1312953,
-      "anyPrizeOddsOneIn": 4.2800001218627015,
+      "totalWinningTicketsClaimed": 862345,
+      "totalWinningTicketsRemaining": 1307915,
+      "anyPrizeOddsOneIn": 4.279999847084864,
       "topPrizeMultiplier": 15000,
       "prizeLevels": [
         {
@@ -5513,50 +5513,50 @@
         {
           "amount": 100,
           "totalPrizes": 3710,
-          "claimedPrizes": 1573,
-          "remainingPrizes": 2137
+          "claimedPrizes": 1585,
+          "remainingPrizes": 2125
         },
         {
           "amount": 50,
           "totalPrizes": 11871,
-          "claimedPrizes": 5010,
-          "remainingPrizes": 6861
+          "claimedPrizes": 5035,
+          "remainingPrizes": 6836
         },
         {
           "amount": 30,
           "totalPrizes": 12444,
-          "claimedPrizes": 5181,
-          "remainingPrizes": 7263
+          "claimedPrizes": 5216,
+          "remainingPrizes": 7228
         },
         {
           "amount": 20,
           "totalPrizes": 160970,
-          "claimedPrizes": 67293,
-          "remainingPrizes": 93677
+          "claimedPrizes": 67685,
+          "remainingPrizes": 93285
         },
         {
           "amount": 10,
           "totalPrizes": 210500,
-          "claimedPrizes": 86487,
-          "remainingPrizes": 124013
+          "claimedPrizes": 87025,
+          "remainingPrizes": 123475
         },
         {
           "amount": 5,
           "totalPrizes": 396706,
-          "claimedPrizes": 159354,
-          "remainingPrizes": 237352
+          "claimedPrizes": 160338,
+          "remainingPrizes": 236368
         },
         {
           "amount": 3,
           "totalPrizes": 495056,
-          "claimedPrizes": 193384,
-          "remainingPrizes": 301672
+          "claimedPrizes": 194517,
+          "remainingPrizes": 300539
         },
         {
           "amount": 2,
           "totalPrizes": 878981,
-          "claimedPrizes": 339015,
-          "remainingPrizes": 539966
+          "claimedPrizes": 340934,
+          "remainingPrizes": 538047
         }
       ]
     },
@@ -5569,17 +5569,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 5131500,
       "overallOddsOneIn": 3.99,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5134288,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 1,
-      "topPrizeOddsOneIn": 1859787,
+      "topPrizeOddsOneIn": 1845575,
       "totalWinningTicketsPrinted": 1286789,
-      "totalWinningTicketsClaimed": 820677,
-      "totalWinningTicketsRemaining": 466112,
-      "anyPrizeOddsOneIn": 3.9900002574488536,
+      "totalWinningTicketsClaimed": 824239,
+      "totalWinningTicketsRemaining": 462550,
+      "anyPrizeOddsOneIn": 3.99000108096422,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -5597,44 +5597,44 @@
         {
           "amount": 500,
           "totalPrizes": 474,
-          "claimedPrizes": 323,
-          "remainingPrizes": 151
+          "claimedPrizes": 325,
+          "remainingPrizes": 149
         },
         {
           "amount": 100,
           "totalPrizes": 20528,
-          "claimedPrizes": 13607,
-          "remainingPrizes": 6921
+          "claimedPrizes": 13669,
+          "remainingPrizes": 6859
         },
         {
           "amount": 50,
           "totalPrizes": 68420,
-          "claimedPrizes": 45224,
-          "remainingPrizes": 23196
+          "claimedPrizes": 45428,
+          "remainingPrizes": 22992
         },
         {
           "amount": 20,
           "totalPrizes": 136840,
-          "claimedPrizes": 89431,
-          "remainingPrizes": 47409
+          "claimedPrizes": 89820,
+          "remainingPrizes": 47020
         },
         {
           "amount": 15,
           "totalPrizes": 136840,
-          "claimedPrizes": 88742,
-          "remainingPrizes": 48098
+          "claimedPrizes": 89123,
+          "remainingPrizes": 47717
         },
         {
           "amount": 10,
           "totalPrizes": 376353,
-          "claimedPrizes": 241654,
-          "remainingPrizes": 134699
+          "claimedPrizes": 242710,
+          "remainingPrizes": 133643
         },
         {
           "amount": 5,
           "totalPrizes": 547274,
-          "claimedPrizes": 341666,
-          "remainingPrizes": 205608
+          "claimedPrizes": 343134,
+          "remainingPrizes": 204140
         }
       ]
     },
@@ -5647,17 +5647,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 8137550,
       "overallOddsOneIn": 4.05,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8142100,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 0,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 1324467.5,
+      "topPrizeOddsOneIn": 1319161,
       "totalWinningTicketsPrinted": 2010395,
-      "totalWinningTicketsClaimed": 702279,
-      "totalWinningTicketsRemaining": 1308116,
-      "anyPrizeOddsOneIn": 4.05000015289164,
+      "totalWinningTicketsClaimed": 707520,
+      "totalWinningTicketsRemaining": 1302875,
+      "anyPrizeOddsOneIn": 4.050000191883335,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -5687,44 +5687,44 @@
         {
           "amount": 500,
           "totalPrizes": 2849,
-          "claimedPrizes": 1057,
-          "remainingPrizes": 1792
+          "claimedPrizes": 1068,
+          "remainingPrizes": 1781
         },
         {
           "amount": 200,
           "totalPrizes": 27075,
-          "claimedPrizes": 9688,
-          "remainingPrizes": 17387
+          "claimedPrizes": 9761,
+          "remainingPrizes": 17314
         },
         {
           "amount": 100,
           "totalPrizes": 108596,
-          "claimedPrizes": 38497,
-          "remainingPrizes": 70099
+          "claimedPrizes": 38793,
+          "remainingPrizes": 69803
         },
         {
           "amount": 50,
           "totalPrizes": 162724,
-          "claimedPrizes": 57876,
-          "remainingPrizes": 104848
+          "claimedPrizes": 58272,
+          "remainingPrizes": 104452
         },
         {
           "amount": 30,
           "totalPrizes": 366233,
-          "claimedPrizes": 129612,
-          "remainingPrizes": 236621
+          "claimedPrizes": 130591,
+          "remainingPrizes": 235642
         },
         {
           "amount": 20,
           "totalPrizes": 488242,
-          "claimedPrizes": 171064,
-          "remainingPrizes": 317178
+          "claimedPrizes": 172343,
+          "remainingPrizes": 315899
         },
         {
           "amount": 10,
           "totalPrizes": 854454,
-          "claimedPrizes": 294410,
-          "remainingPrizes": 560044
+          "claimedPrizes": 296617,
+          "remainingPrizes": 557837
         }
       ]
     },
@@ -5737,17 +5737,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 5088000,
       "overallOddsOneIn": 4.19,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5083576,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 3,
-      "topPrizeOddsOneIn": 624419,
+      "topPrizeOddsOneIn": 614812.6666666666,
       "totalWinningTicketsPrinted": 1213264,
-      "totalWinningTicketsClaimed": 766186,
-      "totalWinningTicketsRemaining": 447078,
-      "anyPrizeOddsOneIn": 4.1900004026143085,
+      "totalWinningTicketsClaimed": 773064,
+      "totalWinningTicketsRemaining": 440200,
+      "anyPrizeOddsOneIn": 4.19,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -5765,44 +5765,44 @@
         {
           "amount": 500,
           "totalPrizes": 591,
-          "claimedPrizes": 391,
-          "remainingPrizes": 200
+          "claimedPrizes": 393,
+          "remainingPrizes": 198
         },
         {
           "amount": 100,
           "totalPrizes": 14345,
-          "claimedPrizes": 9301,
-          "remainingPrizes": 5044
+          "claimedPrizes": 9393,
+          "remainingPrizes": 4952
         },
         {
           "amount": 50,
           "totalPrizes": 67840,
-          "claimedPrizes": 44482,
-          "remainingPrizes": 23358
+          "claimedPrizes": 44887,
+          "remainingPrizes": 22953
         },
         {
           "amount": 25,
           "totalPrizes": 135680,
-          "claimedPrizes": 88241,
-          "remainingPrizes": 47439
+          "claimedPrizes": 89016,
+          "remainingPrizes": 46664
         },
         {
           "amount": 15,
           "totalPrizes": 192234,
-          "claimedPrizes": 123310,
-          "remainingPrizes": 68924
+          "claimedPrizes": 124455,
+          "remainingPrizes": 67779
         },
         {
           "amount": 10,
           "totalPrizes": 293947,
-          "claimedPrizes": 186509,
-          "remainingPrizes": 107438
+          "claimedPrizes": 188175,
+          "remainingPrizes": 105772
         },
         {
           "amount": 5,
           "totalPrizes": 508582,
-          "claimedPrizes": 313923,
-          "remainingPrizes": 194659
+          "claimedPrizes": 316716,
+          "remainingPrizes": 191866
         }
       ]
     },
@@ -5815,17 +5815,17 @@
       "ticketPrice": 2,
       "approxTicketsInGame": 3998625,
       "overallOddsOneIn": 4.07,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 3998181,
       "topPrizeAmount": 30000,
       "topPrizesPrinted": 8,
       "topPrizesClaimed": 2,
       "topPrizesRemaining": 6,
-      "topPrizeOddsOneIn": 376593,
+      "topPrizeOddsOneIn": 373355.3333333333,
       "totalWinningTicketsPrinted": 982354,
-      "totalWinningTicketsClaimed": 427180,
-      "totalWinningTicketsRemaining": 555174,
-      "anyPrizeOddsOneIn": 4.069999675777324,
+      "totalWinningTicketsClaimed": 431953,
+      "totalWinningTicketsRemaining": 550401,
+      "anyPrizeOddsOneIn": 4.069999872819999,
       "topPrizeMultiplier": 15000,
       "prizeLevels": [
         {
@@ -5837,56 +5837,56 @@
         {
           "amount": 500,
           "totalPrizes": 135,
-          "claimedPrizes": 80,
-          "remainingPrizes": 55
+          "claimedPrizes": 82,
+          "remainingPrizes": 53
         },
         {
           "amount": 100,
           "totalPrizes": 2009,
-          "claimedPrizes": 984,
-          "remainingPrizes": 1025
+          "claimedPrizes": 993,
+          "remainingPrizes": 1016
         },
         {
           "amount": 50,
           "totalPrizes": 5019,
-          "claimedPrizes": 2435,
-          "remainingPrizes": 2584
+          "claimedPrizes": 2458,
+          "remainingPrizes": 2561
         },
         {
           "amount": 30,
           "totalPrizes": 7470,
-          "claimedPrizes": 3611,
-          "remainingPrizes": 3859
+          "claimedPrizes": 3646,
+          "remainingPrizes": 3824
         },
         {
           "amount": 20,
           "totalPrizes": 31989,
-          "claimedPrizes": 15050,
-          "remainingPrizes": 16939
+          "claimedPrizes": 15202,
+          "remainingPrizes": 16787
         },
         {
           "amount": 10,
           "totalPrizes": 71985,
-          "claimedPrizes": 32873,
-          "remainingPrizes": 39112
+          "claimedPrizes": 33236,
+          "remainingPrizes": 38749
         },
         {
           "amount": 5,
           "totalPrizes": 223971,
-          "claimedPrizes": 98109,
-          "remainingPrizes": 125862
+          "claimedPrizes": 99234,
+          "remainingPrizes": 124737
         },
         {
           "amount": 4,
           "totalPrizes": 231725,
-          "claimedPrizes": 101207,
-          "remainingPrizes": 130518
+          "claimedPrizes": 102340,
+          "remainingPrizes": 129385
         },
         {
           "amount": 2,
           "totalPrizes": 408043,
-          "claimedPrizes": 172829,
-          "remainingPrizes": 235214
+          "claimedPrizes": 174760,
+          "remainingPrizes": 233283
         }
       ]
     },
@@ -5899,17 +5899,17 @@
       "ticketPrice": 1,
       "approxTicketsInGame": 8894850,
       "overallOddsOneIn": 4.49,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 8900864,
       "topPrizeAmount": 500,
       "topPrizesPrinted": 57,
       "topPrizesClaimed": 44,
       "topPrizesRemaining": 13,
-      "topPrizeOddsOneIn": 312451.53846153844,
+      "topPrizeOddsOneIn": 306901.8461538461,
       "totalWinningTicketsPrinted": 1982375,
-      "totalWinningTicketsClaimed": 1077727,
-      "totalWinningTicketsRemaining": 904648,
-      "anyPrizeOddsOneIn": 4.4900005305931145,
+      "totalWinningTicketsClaimed": 1093795,
+      "totalWinningTicketsRemaining": 888580,
+      "anyPrizeOddsOneIn": 4.4899997749217855,
       "topPrizeMultiplier": 500,
       "prizeLevels": [
         {
@@ -5921,56 +5921,56 @@
         {
           "amount": 100,
           "totalPrizes": 2246,
-          "claimedPrizes": 1498,
-          "remainingPrizes": 748
+          "claimedPrizes": 1513,
+          "remainingPrizes": 733
         },
         {
           "amount": 50,
           "totalPrizes": 756,
-          "claimedPrizes": 497,
-          "remainingPrizes": 259
+          "claimedPrizes": 503,
+          "remainingPrizes": 253
         },
         {
           "amount": 40,
           "totalPrizes": 2745,
-          "claimedPrizes": 1757,
-          "remainingPrizes": 988
+          "claimedPrizes": 1782,
+          "remainingPrizes": 963
         },
         {
           "amount": 20,
           "totalPrizes": 39577,
-          "claimedPrizes": 24846,
-          "remainingPrizes": 14731
+          "claimedPrizes": 25215,
+          "remainingPrizes": 14362
         },
         {
           "amount": 10,
           "totalPrizes": 69190,
-          "claimedPrizes": 41744,
-          "remainingPrizes": 27446
+          "claimedPrizes": 42373,
+          "remainingPrizes": 26817
         },
         {
           "amount": 5,
           "totalPrizes": 79100,
-          "claimedPrizes": 45803,
-          "remainingPrizes": 33297
+          "claimedPrizes": 46519,
+          "remainingPrizes": 32581
         },
         {
           "amount": 4,
           "totalPrizes": 247168,
-          "claimedPrizes": 139773,
-          "remainingPrizes": 107395
+          "claimedPrizes": 141773,
+          "remainingPrizes": 105395
         },
         {
           "amount": 2,
           "totalPrizes": 533342,
-          "claimedPrizes": 291462,
-          "remainingPrizes": 241880
+          "claimedPrizes": 295839,
+          "remainingPrizes": 237503
         },
         {
           "amount": 1,
           "totalPrizes": 1008194,
-          "claimedPrizes": 530303,
-          "remainingPrizes": 477891
+          "claimedPrizes": 538234,
+          "remainingPrizes": 469960
         }
       ]
     },
@@ -5983,17 +5983,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 6203625,
       "overallOddsOneIn": 3.89,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6198497,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 3,
       "topPrizesRemaining": 2,
-      "topPrizeOddsOneIn": 1368226,
+      "topPrizeOddsOneIn": 1347278,
       "totalWinningTicketsPrinted": 1593444,
-      "totalWinningTicketsClaimed": 889986,
-      "totalWinningTicketsRemaining": 703458,
-      "anyPrizeOddsOneIn": 3.8900005401886113,
+      "totalWinningTicketsClaimed": 900756,
+      "totalWinningTicketsRemaining": 692688,
+      "anyPrizeOddsOneIn": 3.8899995380315526,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -6011,50 +6011,50 @@
         {
           "amount": 500,
           "totalPrizes": 878,
-          "claimedPrizes": 549,
-          "remainingPrizes": 329
+          "claimedPrizes": 555,
+          "remainingPrizes": 323
         },
         {
           "amount": 250,
           "totalPrizes": 1318,
-          "claimedPrizes": 799,
-          "remainingPrizes": 519
+          "claimedPrizes": 811,
+          "remainingPrizes": 507
         },
         {
           "amount": 100,
           "totalPrizes": 17023,
-          "claimedPrizes": 10218,
-          "remainingPrizes": 6805
+          "claimedPrizes": 10328,
+          "remainingPrizes": 6695
         },
         {
           "amount": 50,
           "totalPrizes": 68917,
-          "claimedPrizes": 41365,
-          "remainingPrizes": 27552
+          "claimedPrizes": 41884,
+          "remainingPrizes": 27033
         },
         {
           "amount": 25,
           "totalPrizes": 132322,
-          "claimedPrizes": 77156,
-          "remainingPrizes": 55166
+          "claimedPrizes": 78023,
+          "remainingPrizes": 54299
         },
         {
           "amount": 20,
           "totalPrizes": 132499,
-          "claimedPrizes": 76504,
-          "remainingPrizes": 55995
+          "claimedPrizes": 77459,
+          "remainingPrizes": 55040
         },
         {
           "amount": 10,
           "totalPrizes": 496255,
-          "claimedPrizes": 278956,
-          "remainingPrizes": 217299
+          "claimedPrizes": 282314,
+          "remainingPrizes": 213941
         },
         {
           "amount": 5,
           "totalPrizes": 744171,
-          "claimedPrizes": 404404,
-          "remainingPrizes": 339767
+          "claimedPrizes": 409347,
+          "remainingPrizes": 334824
         }
       ]
     },
@@ -6067,17 +6067,17 @@
       "ticketPrice": 10,
       "approxTicketsInGame": 5614100,
       "overallOddsOneIn": 3.89,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5611193,
       "topPrizeAmount": 250000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 712557.5,
+      "topPrizeOddsOneIn": 704292.25,
       "totalWinningTicketsPrinted": 1442466,
-      "totalWinningTicketsClaimed": 709759,
-      "totalWinningTicketsRemaining": 732707,
-      "anyPrizeOddsOneIn": 3.8899996860955333,
+      "totalWinningTicketsClaimed": 718258,
+      "totalWinningTicketsRemaining": 724208,
+      "anyPrizeOddsOneIn": 3.8899998343017477,
       "topPrizeMultiplier": 25000,
       "prizeLevels": [
         {
@@ -6101,44 +6101,44 @@
         {
           "amount": 500,
           "totalPrizes": 1908,
-          "claimedPrizes": 965,
-          "remainingPrizes": 943
+          "claimedPrizes": 977,
+          "remainingPrizes": 931
         },
         {
           "amount": 200,
           "totalPrizes": 13239,
-          "claimedPrizes": 6684,
-          "remainingPrizes": 6555
+          "claimedPrizes": 6755,
+          "remainingPrizes": 6484
         },
         {
           "amount": 100,
           "totalPrizes": 79543,
-          "claimedPrizes": 40328,
-          "remainingPrizes": 39215
+          "claimedPrizes": 40777,
+          "remainingPrizes": 38766
         },
         {
           "amount": 50,
           "totalPrizes": 112282,
-          "claimedPrizes": 56663,
-          "remainingPrizes": 55619
+          "claimedPrizes": 57380,
+          "remainingPrizes": 54902
         },
         {
           "amount": 25,
           "totalPrizes": 269544,
-          "claimedPrizes": 133551,
-          "remainingPrizes": 135993
+          "claimedPrizes": 135175,
+          "remainingPrizes": 134369
         },
         {
           "amount": 20,
           "totalPrizes": 381940,
-          "claimedPrizes": 188335,
-          "remainingPrizes": 193605
+          "claimedPrizes": 190572,
+          "remainingPrizes": 191368
         },
         {
           "amount": 10,
           "totalPrizes": 583425,
-          "claimedPrizes": 282948,
-          "remainingPrizes": 300477
+          "claimedPrizes": 286337,
+          "remainingPrizes": 297088
         }
       ]
     },
@@ -6151,17 +6151,17 @@
       "ticketPrice": 20,
       "approxTicketsInGame": 6118775,
       "overallOddsOneIn": 3.8,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 6118464,
       "topPrizeAmount": 1000000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 0,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 1203721.25,
+      "topPrizeOddsOneIn": 1199354,
       "totalWinningTicketsPrinted": 1610122,
-      "totalWinningTicketsClaimed": 343047,
-      "totalWinningTicketsRemaining": 1267075,
-      "anyPrizeOddsOneIn": 3.8,
+      "totalWinningTicketsClaimed": 347644,
+      "totalWinningTicketsRemaining": 1262478,
+      "anyPrizeOddsOneIn": 3.799999683162796,
       "topPrizeMultiplier": 50000,
       "prizeLevels": [
         {
@@ -6185,32 +6185,32 @@
         {
           "amount": 500,
           "totalPrizes": 5110,
-          "claimedPrizes": 1083,
-          "remainingPrizes": 4027
+          "claimedPrizes": 1095,
+          "remainingPrizes": 4015
         },
         {
           "amount": 200,
           "totalPrizes": 75318,
-          "claimedPrizes": 16246,
-          "remainingPrizes": 59072
+          "claimedPrizes": 16495,
+          "remainingPrizes": 58823
         },
         {
           "amount": 100,
           "totalPrizes": 367170,
-          "claimedPrizes": 79827,
-          "remainingPrizes": 287343
+          "claimedPrizes": 80875,
+          "remainingPrizes": 286295
         },
         {
           "amount": 40,
           "totalPrizes": 489415,
-          "claimedPrizes": 104049,
-          "remainingPrizes": 385366
+          "claimedPrizes": 105412,
+          "remainingPrizes": 384003
         },
         {
           "amount": 20,
           "totalPrizes": 672882,
-          "claimedPrizes": 141797,
-          "remainingPrizes": 531085
+          "claimedPrizes": 143722,
+          "remainingPrizes": 529160
         }
       ]
     },
@@ -6223,17 +6223,17 @@
       "ticketPrice": 2,
       "approxTicketsInGame": 9078875,
       "overallOddsOneIn": 4.86,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 9071093,
       "topPrizeAmount": 30000,
       "topPrizesPrinted": 5,
       "topPrizesClaimed": 1,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 1757665.25,
+      "topPrizeOddsOneIn": 1746477.5,
       "totalWinningTicketsPrinted": 1866480,
-      "totalWinningTicketsClaimed": 419842,
-      "totalWinningTicketsRemaining": 1446638,
-      "anyPrizeOddsOneIn": 4.86000022120254,
+      "totalWinningTicketsClaimed": 429050,
+      "totalWinningTicketsRemaining": 1437430,
+      "anyPrizeOddsOneIn": 4.8600001391372105,
       "topPrizeMultiplier": 15000,
       "prizeLevels": [
         {
@@ -6251,50 +6251,50 @@
         {
           "amount": 300,
           "totalPrizes": 1679,
-          "claimedPrizes": 414,
-          "remainingPrizes": 1265
+          "claimedPrizes": 419,
+          "remainingPrizes": 1260
         },
         {
           "amount": 100,
           "totalPrizes": 3460,
-          "claimedPrizes": 867,
-          "remainingPrizes": 2593
+          "claimedPrizes": 885,
+          "remainingPrizes": 2575
         },
         {
           "amount": 60,
           "totalPrizes": 27446,
-          "claimedPrizes": 6932,
-          "remainingPrizes": 20514
+          "claimedPrizes": 7060,
+          "remainingPrizes": 20386
         },
         {
           "amount": 20,
           "totalPrizes": 90800,
-          "claimedPrizes": 21856,
-          "remainingPrizes": 68944
+          "claimedPrizes": 22355,
+          "remainingPrizes": 68445
         },
         {
           "amount": 15,
           "totalPrizes": 72655,
-          "claimedPrizes": 17503,
-          "remainingPrizes": 55152
+          "claimedPrizes": 17851,
+          "remainingPrizes": 54804
         },
         {
           "amount": 10,
           "totalPrizes": 145238,
-          "claimedPrizes": 34327,
-          "remainingPrizes": 110911
+          "claimedPrizes": 35055,
+          "remainingPrizes": 110183
         },
         {
           "amount": 5,
           "totalPrizes": 580979,
-          "claimedPrizes": 132398,
-          "remainingPrizes": 448581
+          "claimedPrizes": 135311,
+          "remainingPrizes": 445668
         },
         {
           "amount": 2,
           "totalPrizes": 944203,
-          "claimedPrizes": 205539,
-          "remainingPrizes": 738664
+          "claimedPrizes": 210108,
+          "remainingPrizes": 734095
         }
       ]
     },
@@ -6307,17 +6307,17 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 5138100,
       "overallOddsOneIn": 3.7,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5134997,
       "topPrizeAmount": 100000,
       "topPrizesPrinted": 4,
       "topPrizesClaimed": 0,
       "topPrizesRemaining": 4,
-      "topPrizeOddsOneIn": 844704.5,
+      "topPrizeOddsOneIn": 836246.25,
       "totalWinningTicketsPrinted": 1387837,
-      "totalWinningTicketsClaimed": 474643,
-      "totalWinningTicketsRemaining": 913194,
-      "anyPrizeOddsOneIn": 3.7000002190115135,
+      "totalWinningTicketsClaimed": 483787,
+      "totalWinningTicketsRemaining": 904050,
+      "anyPrizeOddsOneIn": 3.7,
       "topPrizeMultiplier": 20000,
       "prizeLevels": [
         {
@@ -6335,38 +6335,38 @@
         {
           "amount": 500,
           "totalPrizes": 343,
-          "claimedPrizes": 125,
-          "remainingPrizes": 218
+          "claimedPrizes": 127,
+          "remainingPrizes": 216
         },
         {
           "amount": 100,
           "totalPrizes": 17294,
-          "claimedPrizes": 6348,
-          "remainingPrizes": 10946
+          "claimedPrizes": 6487,
+          "remainingPrizes": 10807
         },
         {
           "amount": 50,
           "totalPrizes": 68508,
-          "claimedPrizes": 24760,
-          "remainingPrizes": 43748
+          "claimedPrizes": 25287,
+          "remainingPrizes": 43221
         },
         {
           "amount": 20,
           "totalPrizes": 137016,
-          "claimedPrizes": 48367,
-          "remainingPrizes": 88649
+          "claimedPrizes": 49290,
+          "remainingPrizes": 87726
         },
         {
           "amount": 10,
           "totalPrizes": 616636,
-          "claimedPrizes": 213162,
-          "remainingPrizes": 403474
+          "claimedPrizes": 217164,
+          "remainingPrizes": 399472
         },
         {
           "amount": 5,
           "totalPrizes": 547936,
-          "claimedPrizes": 181845,
-          "remainingPrizes": 366091
+          "claimedPrizes": 185396,
+          "remainingPrizes": 362540
         }
       ]
     },
@@ -6379,66 +6379,66 @@
       "ticketPrice": 5,
       "approxTicketsInGame": 5021250,
       "overallOddsOneIn": 3.94,
-      "detailsAsOfDate": "2026-12-31",
+      "detailsAsOfDate": "2027-01-01",
       "estimatedTotalTicketsAtLaunch": 5025608,
       "topPrizeAmount": 500,
       "topPrizesPrinted": 5256,
-      "topPrizesClaimed": 985,
-      "topPrizesRemaining": 4271,
-      "topPrizeOddsOneIn": 965.4226176539452,
+      "topPrizesClaimed": 1036,
+      "topPrizesRemaining": 4220,
+      "topPrizeOddsOneIn": 965.4428909952607,
       "totalWinningTicketsPrinted": 1275535,
-      "totalWinningTicketsClaimed": 229007,
-      "totalWinningTicketsRemaining": 1046528,
-      "anyPrizeOddsOneIn": 3.939999694227006,
+      "totalWinningTicketsClaimed": 241482,
+      "totalWinningTicketsRemaining": 1034053,
+      "anyPrizeOddsOneIn": 3.9400001740723156,
       "topPrizeMultiplier": 100,
       "prizeLevels": [
         {
           "amount": 500,
           "totalPrizes": 5256,
-          "claimedPrizes": 985,
-          "remainingPrizes": 4271
+          "claimedPrizes": 1036,
+          "remainingPrizes": 4220
         },
         {
           "amount": 100,
           "totalPrizes": 6684,
-          "claimedPrizes": 1270,
-          "remainingPrizes": 5414
+          "claimedPrizes": 1338,
+          "remainingPrizes": 5346
         },
         {
           "amount": 50,
           "totalPrizes": 35570,
-          "claimedPrizes": 6886,
-          "remainingPrizes": 28684
+          "claimedPrizes": 7296,
+          "remainingPrizes": 28274
         },
         {
           "amount": 25,
           "totalPrizes": 23014,
-          "claimedPrizes": 4231,
-          "remainingPrizes": 18783
+          "claimedPrizes": 4485,
+          "remainingPrizes": 18529
         },
         {
           "amount": 20,
           "totalPrizes": 107092,
-          "claimedPrizes": 20161,
-          "remainingPrizes": 86931
+          "claimedPrizes": 21234,
+          "remainingPrizes": 85858
         },
         {
           "amount": 15,
           "totalPrizes": 160708,
-          "claimedPrizes": 29556,
-          "remainingPrizes": 131152
+          "claimedPrizes": 31169,
+          "remainingPrizes": 129539
         },
         {
           "amount": 10,
           "totalPrizes": 442030,
-          "claimedPrizes": 79877,
-          "remainingPrizes": 362153
+          "claimedPrizes": 84168,
+          "remainingPrizes": 357862
         },
         {
           "amount": 5,
           "totalPrizes": 495181,
-          "claimedPrizes": 86041,
-          "remainingPrizes": 409140
+          "claimedPrizes": 90756,
+          "remainingPrizes": 404425
         }
       ]
     }
